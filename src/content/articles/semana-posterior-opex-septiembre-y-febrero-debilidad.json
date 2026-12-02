@@ -1,0 +1,123 @@
+{
+  "slug": "semana-posterior-opex-septiembre-y-febrero-debilidad",
+  "pillar": "trading-y-estacionalidad-bursatil",
+  "path": "/trading-y-estacionalidad-bursatil/semana-posterior-opex-septiembre-y-febrero-debilidad/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "debilidad semana posterior a vencimiento opciones",
+  "title": "La Debilidad Estadística de la Semana Posterior al OpEx: Datos Históricos y Gestión",
+  "seoTitle": "La Debilidad Estadística de la Semana Posterior al OpEx: Datos…",
+  "metaDescription": "Estudio cuantitativo y guía práctica sobre La Debilidad Estadística de la Semana Posterior al OpEx: Datos Históricos y Gestión: estadísticas reales de Dow.",
+  "excerpt": "Datos históricos multidecadales y reglas objetivas de ejecución sobre La Debilidad Estadística de la Semana Posterior al OpEx enfocadas en inversores y swing traders.",
+  "quickAnswer": "En las últimas décadas verificadas por RadarSemis, **Febrero** registró: **IXIC 50 años: +26 / -24 (52.0 %, media +0.45 %)** en Nasdaq, **DJI 34 años: +21 / -13 (61.8 %, media -0.02 %)** en Dow Jones y **SOX 31 años: +19 / -12 (61.3 %, media +2.59 %)** en semiconductores (SOX).",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using elevated three-quarter workspace perspective, showing financial trading workstation screen displaying statistical probability matrices and historical Nasdaq candlestick performance, set against minimalist Scandinavian studio surface with clean cable routing under crisp 5000K R&D laboratory overhead illumination. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "La Debilidad Estadística de la Semana Posterior al OpEx: Datos Históricos y Gestión"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Analizar **La Debilidad Estadística de la Semana Posterior al OpEx: Datos Históricos y Gestión** con datos históricos reales elimina los mitos populares de Wall Street y coloca probabilidades verificables sobre la mesa. Al medir cuántos cierres positivos frente a negativos acumularon el **Nasdaq Composite (50 años, 1976–2025)**, el **Dow Jones (34 años)** y el índice **PHLX Semiconductor (SOX, 31 años)** durante **Febrero**, los operadores descubren patrones claros de liquidez institucional y rotación."
+    },
+    {
+      "type": "h2",
+      "text": "Conteo histórico verificado de Febrero en Nasdaq, Dow Jones y SOX"
+    },
+    {
+      "type": "p",
+      "text": "Los registros acumulados en nuestra base estadística permiten contrastar cómo se ha comportado Febrero tanto en el mercado amplio estadounidense como en el subsector más volátil de microchips."
+    },
+    {
+      "type": "table",
+      "caption": "Estadística histórica multidecadal de Febrero en Wall Street (series reales RadarSemis)",
+      "headers": [
+        "Índice Bursátil",
+        "Historial Medido (Positivos vs Negativos)",
+        "Implicación Operativa"
+      ],
+      "rows": [
+        [
+          "Nasdaq Composite (IXIC)",
+          "IXIC 50 años: +26 / -24 (52.0 %, media +0.45 %)",
+          "Termómetro principal de tecnología y megacaps de IA"
+        ],
+        [
+          "Dow Jones Industrial (DJI)",
+          "DJI 34 años: +21 / -13 (61.8 %, media -0.02 %)",
+          "Referencia de amplitud e industriales de gran capitalización"
+        ],
+        [
+          "PHLX Semiconductor (SOX)",
+          "SOX 31 años: +19 / -12 (61.3 %, media +2.59 %)",
+          "Mayor apalancamiento direccional en fabricantes y diseño de chips"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dinámica semanal dentro de Febrero y factores estacionales"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "Lectura cuantitativa de Febrero",
+      "text": "Incluso dentro de meses históricamente favorables, las distintas semanas del mes se comportan de forma asimétrica debido a los **flujos automáticos de aportación 401(k)** en los primeros días hábiles, los **vencimientos mensuales de opciones (OpEx)** en el tercer viernes y el rebalanceo de final de mes. En nuestro [laboratorio interactivo de estadísticas](/estadisticas-mercado/) puedes revisar cada una de las 4 semanas por separado."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo integrar este sesgo histórico en tu plan de trading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Combina estacionalidad con tendencia de precio:** un sesgo alcista tiene mucha más tracción cuando el SOX cotiza por encima de su media móvil de 21 y 50 días.",
+        "**Respeta las semanas OpEx y datos macro FOMC/CPI:** los vencimientos de opciones y decisiones de tipos pueden acelerar los movimientos intradía.",
+        "**Dimensiona por ATR real:** las acciones de chips duplican la volatilidad del S&P 500; ajusta el tamaño de posición para no arriesgar más del 1 % de tu capital por operación.",
+        "**Revisa también meses vecinos:** contrasta el cierre anterior y posterior desde la [guía general de estacionalidad](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres consultar semana a semana las probabilidades históricas de este mes en Nasdaq, Dow y SOX? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se miden las probabilidades históricas en RadarSemis.com?",
+      "a": "Calculamos el retorno entre el cierre anterior y el cierre final de cada mes, semana o evento sobre series reales de hasta 50 años en IXIC/SPX y 31–34 años en SOX/DJI."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre media y mediana en estadística bursátil?",
+      "a": "La media aritmética puede verse arrastrada por un año extremo (como 2000 o 2008), mientras que la mediana muestra el retorno típico central que vivió el mercado en el 50 % de los años."
+    },
+    {
+      "q": "¿Qué importancia tiene el tamaño de la muestra?",
+      "a": "Cuantas más décadas o episodios independientes contenga una serie (idealmente >30 observaciones), más robusto es su valor orientativo frente al azar."
+    },
+    {
+      "q": "¿Dónde encuentro libros recomendados sobre estacionalidad y trading cuantitativo?",
+      "a": "En nuestro silo especializado de libros de bolsa y semiconductores en Amazon, donde analizamos obras como el Stock Trader's Almanac y Advances in Financial Machine Learning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RadarSemis Quantitative Seasonality Database",
+      "url": "https://radarsemis.com/estadisticas-mercado/"
+    },
+    {
+      "label": "Stock Trader's Almanac Historical Methodology",
+      "url": "https://stocktradersalmanac.com/"
+    }
+  ],
+  "related": [
+    "/trading-y-estacionalidad-bursatil/",
+    "/trading-y-estacionalidad-bursatil/probabilidad-condicional-tras-subida-mayor-20-anual/",
+    "/trading-y-estacionalidad-bursatil/estacionalidad-intradia-primera-y-ultima-hora-nyse/",
+    "/trading-y-estacionalidad-bursatil/ratio-put-call-cboe-sentimiento-extremo-tecnologia/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/semana-posterior-opex-septiembre-y-febrero-debilidad.webp"
+}

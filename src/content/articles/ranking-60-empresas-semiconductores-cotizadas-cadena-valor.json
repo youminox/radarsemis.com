@@ -1,0 +1,138 @@
+{
+  "slug": "ranking-60-empresas-semiconductores-cotizadas-cadena-valor",
+  "pillar": "empresas-semiconductores",
+  "path": "/empresas-semiconductores/ranking-60-empresas-semiconductores-cotizadas-cadena-valor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ranking empresas de semiconductores cotizadas en bolsa",
+  "title": "Mapa de las 60 Empresas de Semiconductores Cotizadas Clasificadas por Eslabón Industrial",
+  "seoTitle": "Mapa de las 60 Empresas de Semiconductores Cotizadas…",
+  "metaDescription": "Mapa completo de las 60 principales empresas de semiconductores cotizadas en bolsa clasificadas por eslabón: diseño IA, foundry, WFE, EDA y memoria.",
+  "excerpt": "Clasificación operativa de las 60 mayores acciones globales de microchips para construir watchlists sin correlaciones ciegas entre eslabones.",
+  "quickAnswer": "Las **60 principales cotizadas de semiconductores** se dividen en seis bloques complementarios: **diseño IA y ASICs** (`NVDA, AVGO, AMD`), **fundiciones** (`TSM, GFS, UMC`), **equipos WFE y EUV** (`ASML, AMAT, LRCX, KLAC`), **software EDA** (`SNPS, CDNS`), **memoria** (`MU, SK Hynix`) y **analógicos/potencia** (`TXN, ADI, ON, IFNNY`).",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 85mm f/2.0 crisp shallow depth-of-field close-up, showing multi-monitor equity research workstation displaying a global sector taxonomy of semiconductor companies and wafer fabrication metrics, set against dark American walnut trading desk with matte steel monitor arms under warm tungsten desk lamp paired with balanced monitor glow at dusk. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Mapa de las 60 Empresas de Semiconductores Cotizadas Clasificadas por Eslabón Industrial"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ordenar por capitalización de mercado a las **60 principales empresas cotizadas de semiconductores** solo muestra la fotografía superficial de Wall Street; para construir una cartera o lista de seguimiento profesional es mucho más útil agruparlas por su función exacta dentro de la cadena física de producción, diseño, equipos, software y empaquetado."
+    },
+    {
+      "type": "h2",
+      "text": "Taxonomía institucional de las 60 cotizadas globales de chips"
+    },
+    {
+      "type": "p",
+      "text": "En el ecosistema actual conviven compañías estadounidenses, europeas (Países Bajos, Alemania, Francia/Italia, Reino Unido, Noruega) y asiáticas (Taiwán, Japón, Corea del Sur). Desde el [pilar principal de empresas de semiconductores](/empresas-semiconductores/) puedes navegar al análisis individual de cada una de estas cotizadas."
+    },
+    {
+      "type": "table",
+      "caption": "Agrupación estratégica de las 60 principales acciones de semiconductores por eslabón",
+      "headers": [
+        "Categoría Estratégica",
+        "Tickers Representativos",
+        "Motor Principal de Beneficios",
+        "Perfil de Volatilidad"
+      ],
+      "rows": [
+        [
+          "Cómputo IA, CPUs & ASICs",
+          "NVDA, AVGO, AMD, INTC, QCOM, MRVL, ARM, 2454.TW",
+          "Centros de datos IA, PCs y conectividad móvil",
+          "Alta Beta / Momentum IA"
+        ],
+        [
+          "Fundiciones (Foundries)",
+          "TSM, GFS, UMC, 005930.KS",
+          "Precio por oblea en 2nm–28nm y empaquetado CoWoS",
+          "Intensivo en CapEx y utilización"
+        ],
+        [
+          "Litografía, WFE & Metrología",
+          "ASML, AMAT, LRCX, KLAC, TOELY, ASMIY, LSRCY, ONTO, CAMT",
+          "Expansión de fabs globales e intensidad GAAFET/HBM",
+          "Crecimiento secular + ciclos WFE"
+        ],
+        [
+          "Software EDA & Conectividad Racks",
+          "SNPS, CDNS, ALAB, CRDO, RMBS, LSCC",
+          "I+D obligatorio en chips y ancho de banda PCIe/CXL",
+          "Márgenes altos y fuerte crecimiento"
+        ],
+        [
+          "Memoria HBM/DRAM & Analógicos",
+          "MU, 000660.KS, TXN, ADI, NXPI, MPWR, ON, MCHP, STM, IFNNY",
+          "Pilas HBM3E para IA, automoción EV e industria",
+          "Cíclica de precios spot / inventarios"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo usar este mapa sectorial para evitar riesgos ocultos de correlación"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Regla de oro para portafolios de semiconductores",
+      "text": "Comprar cinco diseñadores fabless de centros de datos IA al mismo tiempo no diversifica realmente el riesgo: todos dependen de TSMC CoWoS y del mismo presupuesto de CapEx de cinco hiperescaladores. Combinar distintos eslabones —por ejemplo diseño IA, maquinaria de inspección o software EDA, y analógicos automotrices— reduce la correlación ante pausas sectoriales."
+    },
+    {
+      "type": "h2",
+      "text": "Siguientes pasos recomendados en tu investigación"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Compara líderes cara a cara:** utiliza nuestro silo de [comparativas de acciones de chips](/comparativas-acciones-chips/) para enfrentar balances y fosos tecnológicos.",
+        "**Revisa ponderación en índices:** comprueba qué pesos asignan los grandes fondos en [ETFs e índices SOX, SMH y SOXX](/etfs-e-indices-semiconductores/).",
+        "**Verifica el calendario estacional:** consulta las semanas estadísticamente favorables o vulnerables en [estacionalidad histórica de bolsa](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Qué ticker de estas 60 empresas quieres investigar hoy con el Analista IA de RadarSemis?"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas empresas de semiconductores suelen considerarse líderes institucionales?",
+      "a": "El núcleo líquido institucional está formado por unas 30 a 60 cotizadas globales repartidas entre EE. UU. (Nasdaq/NYSE), Taiwán, Países Bajos, Japón, Corea del Sur y Europa."
+    },
+    {
+      "q": "¿Todas las empresas de semiconductores se comportan igual en bolsa?",
+      "a": "No. Mientras que las empresas de software EDA tienen ingresos recurrentes estables, la memoria DRAM y los subproveedores WFE presentan ciclos acusados de expansión y contracción."
+    },
+    {
+      "q": "¿Por qué no figuran todas las empresas asiáticas en ETFs como SOXX?",
+      "a": "Muchos índices estadounidenses filtran únicamente acciones o ADRs listados en bolsas de Estados Unidos, dejando fuera acciones locales de Tokio, Seúl o Taipéi sin ADR."
+    },
+    {
+      "q": "¿Cómo empezar a seguir estas 60 empresas sin abrumarse?",
+      "a": "Elige 2 o 3 compañías dominantes por cada uno de los cinco grandes eslabones y sigue sus márgenes brutos y días de inventario cada trimestre."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Semiconductor Industry Association (SIA)",
+      "url": "https://www.semiconductors.org/"
+    },
+    {
+      "label": "Nasdaq PHLX Semiconductor Index (SOX)",
+      "url": "https://www.nasdaq.com/market-activity/index/sox"
+    }
+  ],
+  "related": [
+    "/empresas-semiconductores/",
+    "/empresas-semiconductores/acciones-tsmc-modelo-de-negocio-y-foso-defensivo/",
+    "/empresas-semiconductores/invertir-en-tsmc-ingresos-margenes-y-riesgos-ciclicos/",
+    "/empresas-semiconductores/acciones-cadence-design-systems-modelo-de-negocio-y-foso-defensivo/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/ranking-60-empresas-semiconductores-cotizadas-cadena-valor.webp"
+}

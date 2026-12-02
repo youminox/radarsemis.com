@@ -1,0 +1,144 @@
+{
+  "slug": "trading-y-estacionalidad-bursatil",
+  "pillar": "trading-y-estacionalidad-bursatil",
+  "path": "/trading-y-estacionalidad-bursatil/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "estacionalidad historica bolsa nasdaq dow jones semiconductores",
+  "title": "Trading y Estacionalidad Histórica en Bolsa: Dow Jones, Nasdaq, S&P 500 e Índice SOX",
+  "seoTitle": "Trading y Estacionalidad Histórica en Bolsa: Dow Jones, Nasdaq,…",
+  "metaDescription": "Trading y estacionalidad bursátil histórica en Dow Jones, Nasdaq y SOX: probabilidades semanales y mensuales, OpEx, Santa Rally y gestión de riesgo ATR.",
+  "excerpt": "Estadísticas reales de hasta 50 años en Wall Street aplicadas al trading de semiconductores e índices: frecuencias alcistas/bajistas, earnings y control de riesgo.",
+  "quickAnswer": "El laboratorio estadístico de RadarSemis analiza **50 años reales de Nasdaq (IXIC)**, **34 de Dow Jones (DJI)** y **31 de semiconductores (SOX)**: muestra cuántas veces cada mes y semana cerró positivo o negativo (por ej. **Noviembre +37/-13 y 1.ª sem Dic SOX +24/-7**), más reglas de earnings, GEX y riesgo ATR.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 100mm f/2.8 precision hardware macro view, showing quantitative financial workstation displaying multi-decade monthly market seasonality heatmaps and candlestick probability curves, set against dark American walnut trading desk with matte steel monitor arms under soft diffused overcast European industrial daylight. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Trading y Estacionalidad Histórica en Bolsa: Dow Jones, Nasdaq, S&P 500 e Índice SOX"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Operar acciones volátiles de semiconductores o índices como el **Nasdaq Composite (IXIC)** y el **Dow Jones (DJI)** sin conocer las probabilidades históricas del calendario y la gestión matemática del riesgo equivale a navegar sin brújula. En RadarSemis combinamos análisis técnico institucional con nuestro **cron cuantitativo dominical**, construido sobre **50 años reales de Nasdaq y S&P 500 (1976–2025)**, **34 años de Dow Jones** y **31 años de PHLX Semiconductor (SOX)**."
+    },
+    {
+      "type": "h2",
+      "text": "Patrones históricos reales en Dow Jones, Nasdaq y Semiconductores (SOX)"
+    },
+    {
+      "type": "p",
+      "text": "Observar el conteo histórico de cierres positivos frente a negativos a lo largo de décadas revela ventanas recurrentes de flujos institucionales —como noviembre, la primera semana de diciembre o el Rally de Santa Claus— que sirven como filtro probabilístico complementario a la tendencia del mercado."
+    },
+    {
+      "type": "table",
+      "caption": "Frecuencias históricas verificadas de cierres positivos vs negativos en ventanas clave de Wall Street",
+      "headers": [
+        "Ventana / Patrón Estacional",
+        "Nasdaq Composite (50 años)",
+        "Dow Jones (34 años)",
+        "Semiconductores SOX (31 años)"
+      ],
+      "rows": [
+        [
+          "Noviembre completo",
+          "+37 / -13 (74.0 % pos · +2.57 %)",
+          "+26 / -8 (76.5 % pos · +2.69 %)",
+          "+22 / -9 (71.0 % pos · +4.63 %)"
+        ],
+        [
+          "Diciembre completo",
+          "+31 / -19 (62.0 % pos · +1.59 %)",
+          "+23 / -11 (67.7 % pos · +0.97 %)",
+          "+19 / -12 (61.3 % pos · +1.13 %)"
+        ],
+        [
+          "1.ª Semana de Diciembre",
+          "+30 / -20 (60.0 % pos · +0.79 %)",
+          "+23 / -11 (67.7 % pos · +0.44 %)",
+          "+24 / -7 (77.4 % pos · +1.77 %)"
+        ],
+        [
+          "2.ª Semana de Diciembre",
+          "+19 / -31 (38.0 % pos · -0.79 %)",
+          "+17 / -17 (50.0 % · -0.45 %)",
+          "+11 / -20 (35.5 % pos · -1.60 %)"
+        ],
+        [
+          "Rally de Santa Claus (7 ses.)",
+          "+35 / -14 (71.4 % pos · +1.42 %)",
+          "Sesgo alcista histórico robusto",
+          "+20 / -10 (66.7 % pos · +2.34 %)"
+        ],
+        [
+          "Año Pre-Electoral (Ciclo EE. UU.)",
+          "+10 / -2 (83.3 % pos · +30.6 %)",
+          "Mejor año histórico del ciclo",
+          "+5 / -3 (62.5 % pos · +39.7 %)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo usar la estacionalidad sin confundir probabilidad con certeza"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Confluencia estadística + estructura del precio",
+      "text": "Saber que la 1.ª semana de diciembre cerró positiva **24 de 31 veces en el SOX (77.4 %)** y que la 2.ª semana de diciembre solo subió el **35.5 %** de las veces (por ventas fiscales y consolidación pre-OpEx) no sustituye tu stop-loss: sirve para ajustar tamaño de posición, evitar compras impulsivas justo antes de una ventana débil y aprovechar flujos estadísticos a favor."
+    },
+    {
+      "type": "h2",
+      "text": "Herramientas complementarias de ejecución en RadarSemis"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Simulador interactivo en tiempo real:** explora los 12 meses, las 4 semanas de cada mes y condicionales en [Estadísticas Históricas de Mercado](/estadisticas-mercado/).",
+        "**Lectura de catalizadores diarios:** revisa las 6 crónicas diarias antes de apertura y al cierre en [Noticias en Vivo](/noticias/).",
+        "**Bibliografía cuantitativa recomendada:** consulta el *Stock Trader's Almanac* y obras clave en [libros de bolsa y trading quant](/libros-semiconductores-bolsa-y-quant/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres consultar la estadística histórica exacta de cualquier mes, semana o patrón de earnings? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es históricamente el mejor mes y el peor mes para el Nasdaq y el SOX?",
+      "a": "Sobre 50 años de Nasdaq (1976–2025) y 31 de SOX, Noviembre lidera en tasa de acierto y retorno medio (+2.57 % IXIC y +4.63 % SOX), mientras Septiembre concentra los peores promedios históricos (-0.63 % IXIC y -2.05 % SOX)."
+    },
+    {
+      "q": "¿La estacionalidad histórica garantiza que una semana subirá o bajará?",
+      "a": "Nunca. Describe una frecuencia pasada sobre décadas de datos que ayuda a contextualizar probabilidades junto con la tendencia actual y gestión estricta del riesgo."
+    },
+    {
+      "q": "¿Qué pasa con las acciones de chips durante la temporada de resultados (earnings)?",
+      "a": "La volatilidad implícita de las opciones descuenta movimientos fuertes; tras publicar, el IV Crush desploma la prima de opciones compradas y suele detonar el Post-Earnings Announcement Drift."
+    },
+    {
+      "q": "¿Dónde puedo consultar la estadística actualizada de la semana actual?",
+      "a": "En nuestro módulo interactivo de la portada y en la sección dedicada /estadisticas-mercado/, alimentada cada domingo por nuestro cron cuantitativo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RadarSemis Quantitative Market Statistics Lab",
+      "url": "https://radarsemis.com/estadisticas-mercado/"
+    },
+    {
+      "label": "Nasdaq PHLX Semiconductor Index Data",
+      "url": "https://www.nasdaq.com/market-activity/index/sox"
+    }
+  ],
+  "related": [
+    "/trading-y-estacionalidad-bursatil/estacionalidad-enero-bolsa-nasdaq-dow-barometro-enero/",
+    "/trading-y-estacionalidad-bursatil/ciclo-presidencial-eeuu-ano-4-electoral-comportamiento/",
+    "/trading-y-estacionalidad-bursatil/dimensionamiento-posicion-atr-acciones-alta-beta-chips/",
+    "/trading-y-estacionalidad-bursatil/psicotrading-sesgo-recencia-fomo-burbujas-acciones-ia/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/trading-y-estacionalidad-bursatil.webp"
+}

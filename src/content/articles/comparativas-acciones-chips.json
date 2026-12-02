@@ -1,0 +1,127 @@
+{
+  "slug": "comparativas-acciones-chips",
+  "pillar": "comparativas-acciones-chips",
+  "path": "/comparativas-acciones-chips/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "comparativas de acciones de semiconductores",
+  "title": "Comparativas de Acciones de Semiconductores: Duelos Directos de Márgenes, Moat y Valoración",
+  "seoTitle": "Comparativas de Acciones de Semiconductores: Duelos Directos de…",
+  "metaDescription": "99 comparativas cara a cara entre acciones de semiconductores y ETFs: NVIDIA vs AMD/AVGO, TSMC vs ASML/Intel, Micron vs SK Hynix y SMH vs SOXX.",
+  "excerpt": "Duelos directos en español entre las principales acciones de chips, equipos WFE, fundiciones y ETFs para decidir dónde está mejor posicionado tu capital.",
+  "quickAnswer": "Comparar acciones de semiconductores requiere contrastar cuatro variables críticas: **eslabón del modelo de negocio** (fabless, foundry, WFE o EDA), **margen bruto y flujo de caja libre**, **exposición a centros de datos IA frente a ciclos tradicionales** y **riesgo geopolítico/valoración**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 35mm documentary photojournalism lens at eye level, showing balanced split studio composition contrasting two precision silicon processor packages under editorial light, set against anodized brushed aluminum and clean laboratory quartz under natural morning daylight through large studio windows. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Comparativas de Acciones de Semiconductores: Duelos Directos de Márgenes, Moat y Valoración"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Elegir entre dos empresas líderes del sector semiconductores —como **NVIDIA frente a Broadcom**, **TSMC frente a ASML**, **Applied Materials frente a Lam Research** o **Micron frente a SK Hynix**— rara vez se resuelve mirando un único ratio PER estático. En esta sección agrupamos **99 comparativas directas cara a cara** entre acciones individuales, ETFs sectoriales y modelos industriales del silicio."
+    },
+    {
+      "type": "h2",
+      "text": "Marco de cuatro ejes para comparar dos acciones de semiconductores"
+    },
+    {
+      "type": "p",
+      "text": "Cada duelo de nuestra biblioteca evalúa ambas compañías bajo la misma matriz cuantitativa y cualitativa para evitar sesgos de narrativa y detectar dónde radica la verdadera diferencia de riesgo-retorno."
+    },
+    {
+      "type": "table",
+      "caption": "Matriz estándar de comparación entre acciones y ETFs de semiconductores",
+      "headers": [
+        "Eje de Comparación",
+        "Qué Comparamos",
+        "Por Qué Decide el Ganador"
+      ],
+      "rows": [
+        [
+          "1. Modelo y Foso (Moat)",
+          "Fabless vs Foundry vs WFE vs EDA vs IDM",
+          "Define la intensidad de capital y las barreras contra nuevos rivales"
+        ],
+        [
+          "2. Estructura de Márgenes",
+          "Margen bruto, margen FCF y estabilidad en ciclo bajo",
+          "Mide el poder real de fijación de precios sobre clientes"
+        ],
+        [
+          "3. Motor Secular vs Cíclico",
+          "Exposición a centros de datos IA vs automoción/consumo",
+          "Determina la velocidad de expansión de beneficios a 3–5 años"
+        ],
+        [
+          "4. Riesgos y Valoración",
+          "Concentración de clientes, China/Taiwán, SBC y múltiplos",
+          "Evita pagar euforia máxima en el pico de inventarios"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Duelos más consultados por traders e inversores en Wall Street"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cómo aprovechar las comparativas antes de asignar capital",
+      "text": "En lugar de duplicar apuestas idénticas en tu cartera, utiliza los duelos cara a cara para decidir cuál de las dos cotizadas ofrece mejor **margen de seguridad, apalancamiento operativo o menor riesgo geopolítico** según tu perfil de riesgo y horizonte temporal."
+    },
+    {
+      "type": "h2",
+      "text": "Rutas complementarias de análisis en RadarSemis"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Estudia primero cada empresa individual:** accede a los perfiles de negocio en [empresas de semiconductores](/empresas-semiconductores/).",
+        "**Compara también ETFs globales y UCITS:** analiza diferencias entre [SMH, SOXX, XSD y alternativas europeas](/etfs-e-indices-semiconductores/).",
+        "**Verifica física de fabricación:** profundiza en nodos y empaquetado en [cadena de suministro y EUV](/cadena-de-suministro-y-fabricacion/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Qué duelo de acciones de chips quieres analizar hoy con métricas comparadas? Consulta a nuestro Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se decide un duelo entre una empresa fabless y un proveedor de equipos WFE?",
+      "a": "Las diseñadoras fabless ofrecen mayor explosividad cuando capturan una ola arquitectónica (como NVIDIA en CUDA), mientras que los proveedores de equipos WFE como ASML o KLA capturan las inversiones de todos los ganadores posibles a cambio de ciclicidad moderada de CapEx."
+    },
+    {
+      "q": "¿Tiene sentido tener dos competidores directos como NVIDIA y AMD o Applied Materials y Lam Research?",
+      "a": "Solo si cada empresa domina un nicho diferenciado o buscas cobertura parcial dentro de la misma temática sin exceder tu peso máximo sectorial."
+    },
+    {
+      "q": "¿Qué comparativas de ETFs son clave para inversores de habla hispana?",
+      "a": "Los duelos SMH vs SOXX, SOXX vs XSD (peso igualitario) y ETFs estadounidenses frente a UCITS domiciliados en Irlanda (VVSM/SMGB) por retención fiscal."
+    },
+    {
+      "q": "¿Por qué no basta comparar solo el ratio PER entre dos empresas de chips?",
+      "a": "Porque dos acciones con el mismo PER pueden estar en fases opuestas del margen bruto y del consumo de CapEx, cambiando por completo la generación real de caja libre."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SEC EDGAR — Comparables Públicos del Sector",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    },
+    {
+      "label": "Nasdaq PHLX Semiconductor Index",
+      "url": "https://www.nasdaq.com/market-activity/index/sox"
+    }
+  ],
+  "related": [
+    "/comparativas-acciones-chips/nvidia-vs-amd-que-accion-elegir-analisis/",
+    "/comparativas-acciones-chips/amd-vs-broadcom-que-accion-elegir-analisis/",
+    "/comparativas-acciones-chips/nxp-vs-renesas-que-accion-elegir-analisis/",
+    "/comparativas-acciones-chips/smh-vs-psi-que-accion-elegir-analisis/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/comparativas-acciones-chips.webp"
+}

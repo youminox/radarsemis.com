@@ -1,0 +1,128 @@
+{
+  "slug": "comparativa-noviembre-vs-diciembre-en-bolsa-estadistica",
+  "pillar": "trading-y-estacionalidad-bursatil",
+  "path": "/trading-y-estacionalidad-bursatil/comparativa-noviembre-vs-diciembre-en-bolsa-estadistica/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "noviembre vs diciembre en bolsa estadistica",
+  "title": "Noviembre vs Diciembre en Wall Street: Comparativa de Años Positivos y Negativos por Décadas",
+  "seoTitle": "Noviembre vs Diciembre en Wall Street: Comparativa de Años…",
+  "metaDescription": "Estudio cuantitativo y guía práctica sobre Noviembre vs Diciembre en Wall Street: Comparativa de Años Positivos y Negativos por : estadísticas reales de.",
+  "excerpt": "Datos históricos multidecadales y reglas objetivas de ejecución sobre Noviembre vs Diciembre en Wall Street enfocadas en inversores y swing traders.",
+  "quickAnswer": "En los últimos 50 años de Nasdaq, **Noviembre cerró +37 / -13 (74.0 %, media +2.57 %)** frente a **Diciembre +31 / -19 (62.0 %, media +1.59 %)**; en el índice de chips **SOX**, Noviembre ganó **71.0 % (+4.63 %)** y Diciembre **61.3 % (+1.13 %)**.",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 50mm f/1.8 natural editorial studio perspective, showing financial trading workstation screen displaying statistical probability matrices and historical Nasdaq candlestick performance, set against anodized brushed aluminum and clean laboratory quartz under soft diffused overcast European industrial daylight. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Noviembre vs Diciembre en Wall Street: Comparativa de Años Positivos y Negativos por Décadas"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dominar **Noviembre vs Diciembre en Wall Street: Comparativa de Años Positivos y Negativos por Décadas** marca la diferencia entre operar por corazonadas frente a operar con una metodología cuantitativa replicable. En un sector de alta beta como los semiconductores —donde noticias de TSMC, resultados de NVIDIA o vencimientos de opciones mueven miles de millones en minutos—, combinar contexto estadístico con disciplina matemática protege el capital en las fases de turbulencia."
+    },
+    {
+      "type": "h2",
+      "text": "Evidencia estadística, mecánica del patrón y umbrales clave"
+    },
+    {
+      "type": "p",
+      "text": "Para aplicar correctamente este concepto debes distinguir la mecánica que genera el flujo institucional en el mercado y evaluar si el patrón coincide con la estructura de tendencia actual del **Nasdaq (IXIC)** y el **índice SOX**. Consulta las series históricas actualizadas en nuestra sección de [estadísticas semanales y mensuales de mercado](/estadisticas-mercado/)."
+    },
+    {
+      "type": "table",
+      "caption": "Guía operativa resumida: Noviembre vs Diciembre en Wall Street",
+      "headers": [
+        "Parámetro Táctico",
+        "Criterio / Referencia Cuantitativa",
+        "Aplicación en Acciones de Chips y Nasdaq"
+      ],
+      "rows": [
+        [
+          "Noviembre (50 años IXIC / 31 SOX)",
+          "+37/-13 (74.0 %, +2.57 % IXIC) · +22/-9 (71.0 %, +4.63 % SOX)",
+          "Evita conclusiones sacadas de solo 2 o 3 años aislados"
+        ],
+        [
+          "Diciembre (50 años IXIC / 31 SOX)",
+          "+31/-19 (62.0 %, +1.59 % IXIC) · +19/-12 (61.3 %, +1.13 % SOX)",
+          "Multiplica la tasa de acierto frente a operar contratendencia ciega"
+        ],
+        [
+          "Gestión de Riesgo",
+          "Stop técnico definido y riesgo máximo 0.5 % – 1 % de cuenta por idea",
+          "Protege ante gaps overnight de resultados o titulares BIS"
+        ],
+        [
+          "Verificación Post-Trade",
+          "Registro en diario con expectativa matemática y Profit Factor",
+          "Permite detectar si ejecutas bien tu sistema en mercado real"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Errores psicológicos y de ejecución que arruinan la ventaja"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Sobreajuste y apalancamiento sin control",
+      "text": "Dos peligros destruyen cualquier ventaja estadística en bolsa: el primero es el **overfitting** (creer que una regla rebuscada funcionará igual siempre); el segundo es aumentar desproporcionadamente el tamaño de posición cuando crees tener una 'semana segura'. En los mercados financieros solo existen probabilidades y gestión de riesgo."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist semanal paso a paso para el operador disciplinado"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Revisa el sesgo semanal e informes del domingo:** consulta el boletín semanal en [Estadísticas de Mercado](/estadisticas-mercado/).",
+        "**Verifica el calendario de catalizadores:** fechas de earnings de NVDA/TSM/MU, ventas del día 10 de TSMC, vencimiento OpEx y actas FOMC.",
+        "**Calcula tu tamaño de posición exacto usando el ATR:** a mayor volatilidad del activo (por ejemplo SOXL vs SMH), menor cantidad de acciones.",
+        "**Asegura hardware estable para operar:** evita cortes en momentos críticos revisando [monitores y respaldo UPS en Amazon](/monitores-y-setup-para-traders/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres contrastar este patrón cuantitativo con nuestras tablas históricas de 50 años de Wall Street? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se miden las probabilidades históricas en RadarSemis.com?",
+      "a": "Calculamos el retorno entre el cierre anterior y el cierre final de cada mes, semana o evento sobre series reales de hasta 50 años en IXIC/SPX y 31–34 años en SOX/DJI."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre media y mediana en estadística bursátil?",
+      "a": "La media aritmética puede verse arrastrada por un año extremo (como 2000 o 2008), mientras que la mediana muestra el retorno típico central que vivió el mercado en el 50 % de los años."
+    },
+    {
+      "q": "¿Qué importancia tiene el tamaño de la muestra?",
+      "a": "Cuantas más décadas o episodios independientes contenga una serie (idealmente >30 observaciones), más robusto es su valor orientativo frente al azar."
+    },
+    {
+      "q": "¿Dónde encuentro libros recomendados sobre estacionalidad y trading cuantitativo?",
+      "a": "En nuestro silo especializado de libros de bolsa y semiconductores en Amazon, donde analizamos obras como el Stock Trader's Almanac y Advances in Financial Machine Learning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RadarSemis Quantitative Seasonality Database",
+      "url": "https://radarsemis.com/estadisticas-mercado/"
+    },
+    {
+      "label": "Stock Trader's Almanac Historical Methodology",
+      "url": "https://stocktradersalmanac.com/"
+    }
+  ],
+  "related": [
+    "/trading-y-estacionalidad-bursatil/",
+    "/trading-y-estacionalidad-bursatil/barometro-de-enero-si-enero-sube-sube-el-ano/",
+    "/trading-y-estacionalidad-bursatil/semana-accion-de-gracias-thanksgiving-estadistica-bolsa/",
+    "/trading-y-estacionalidad-bursatil/fuerza-relativa-rs-mansfield-elegir-lideres-sox/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/comparativa-noviembre-vs-diciembre-en-bolsa-estadistica.webp"
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "etfs-e-indices-semiconductores",
+  "pillar": "etfs-e-indices-semiconductores",
+  "path": "/etfs-e-indices-semiconductores/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "etfs e indices de semiconductores",
+  "title": "ETFs e Índices de Semiconductores (SOX, SMH, SOXX y UCITS): Guía para Inversores",
+  "seoTitle": "ETFs e Índices de Semiconductores (SOX, SMH, SOXX y UCITS): Guía…",
+  "metaDescription": "Guía de ETFs e índices de semiconductores: PHLX SOX, SMH, SOXX, XSD, SOXQ, UCITS europeos (VVSM/SEMI) y riesgos de SOXL 3x. Análisis técnico e inversión en Ra",
+  "excerpt": "Todo sobre los ETFs de semiconductores: diferencias de ponderación entre SMH, SOXX y XSD, alternativas UCITS en Europa, comisiones TER y gestión de drawdowns.",
+  "quickAnswer": "Los ETFs de semiconductores permiten invertir en la cadena del chip sin depender de una sola empresa: **SMH** lidera en exposición global concentrada (inc. TSMC y ASML), **SOXX/SOXQ** reparten pesos con límites más estrictos, **XSD** equipondera medianas empresas y **VVSM/SEMI** cubren la normativa europea UCITS.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 35mm documentary photojournalism lens at eye level, showing clean institutional portfolio allocation monitor displaying semiconductor ETF sector weightings and index benchmarks, set against polished optical marble and structured oak office tabletop under natural morning daylight through large studio windows. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "ETFs e Índices de Semiconductores (SOX, SMH, SOXX y UCITS): Guía para Inversores"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Para la gran mayoría de inversores, capturar el crecimiento secular de los microchips a través de **ETFs e índices de semiconductores** resuelve dos problemas simultáneos: evita el riesgo de apostar por el diseñador o fundición equivocada y simplifica el rebalanceo a medida que cambia el liderazgo entre CPUs, GPUs, memoria HBM y equipos de litografía EUV. No obstante, elegir entre **SMH, SOXX, XSD, SOXQ**, vehículos apalancados como **SOXL** o ETFs europeos **UCITS (VVSM, SEMI, HNSC)** implica diferencias enormes de concentración, comisiones y fiscalidad."
+    },
+    {
+      "type": "h2",
+      "text": "Comparativa estructural de los principales índices y ETFs de semiconductores"
+    },
+    {
+      "type": "p",
+      "text": "Antes de comparar comisiones anuales o dividendos, resulta decisivo analizar la metodología de construcción del índice subyacente: mientras unos fondos concentran más del 35 % de todo el patrimonio en apenas dos o tres megacaps, otros aplican topes estrictos o ponderación igualitaria (equal weight) para repartir el peso entre decenas de diseñadores y proveedores de equipos."
+    },
+    {
+      "type": "table",
+      "caption": "Radiografía de los principales ETFs de semiconductores disponibles en EE. UU. y Europa",
+      "headers": [
+        "Ticker / Nombre",
+        "Posiciones",
+        "TER Anual",
+        "Concentración Top",
+        "Perfil Recomendado"
+      ],
+      "rows": [
+        [
+          "VanEck SMH",
+          "25 (EE. UU. + ADRs TSM/ASML)",
+          "0.35 %",
+          "Muy alta (>20 % en #1)",
+          "Máxima exposición a los campeones globales de IA"
+        ],
+        [
+          "iShares SOXX",
+          "30 (Índice NYSE Semi)",
+          "0.35 %",
+          "Moderada (límite ~8–10 %)",
+          "Equilibrio entre megacaps y diversificación EE. UU."
+        ],
+        [
+          "Invesco SOXQ",
+          "30 (Índice PHLX SOX)",
+          "0.19 %",
+          "Moderada (tope 8 %)",
+          "Largo plazo en EE. UU. optimizando comisiones"
+        ],
+        [
+          "SPDR XSD",
+          "~40 (Equal Weight)",
+          "0.35 %",
+          "Mínima (~2.5 % cada valor)",
+          "Exposición fuerte a mid-caps cuando gira el ciclo"
+        ],
+        [
+          "VanEck VVSM / SMGB (UCITS)",
+          "25 (Irlanda Acumulación)",
+          "0.35 %",
+          "Alta (tope 10 % por valor)",
+          "Inversores residentes en España y Unión Europea"
+        ],
+        [
+          "Direxion SOXL (3X)",
+          "300 % diario NYSE Semi",
+          "0.76 %",
+          "Apalancamiento diario",
+          "Exclusivo para swing trading táctico de días"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tres trampas que todo inversor debe evitar al comprar ETFs de chips"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Solapamiento invisible con el Nasdaq-100 y Volatility Decay",
+      "text": "Primero, comprueba qué peso ya tienes en NVIDIA o Broadcom a través de ETFs generales como QQQ o el S&P 500 antes de sobreasignar otro 25 % al mismo sector. Segundo, jamás mantengas a largo plazo un ETF apalancado 3x (SOXL/SOXS) creyendo que triplicará la rentabilidad anual en un mercado con altibajos laterales: el reajuste diario erosiona el capital (*volatility decay*)."
+    },
+    {
+      "type": "h2",
+      "text": "Guía rápida para elegir tu vehículo según geografía y estrategia"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Desde España o la Unión Europea:** prioriza vehículos domiciliados en Irlanda de acumulación como **VVSM**, **SEMI** o **HNSC** para diferir impuestos y beneficiarte del tratado del 15 % sobre dividendos de EE. UU.",
+        "**Desde Latinoamérica o cuentas en brokers de EE. UU.:** evalúa si buscas liderazgo puro (**SMH**), mejor diversificación (**SOXX / SOXQ**) o participación en mid-caps (**XSD**).",
+        "**Aportaciones periódicas (DCA):** un sector con drawdowns históricos frecuentes de -30 % a -45 % premia enormemente el DCA disciplinado frente a compras impulsivas tras euforias verticales.",
+        "**Sigue nuestro laboratorio cuantitativo:** consulta las ventanas estacionales del índice SOX en [trading y estacionalidad bursátil](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿No sabes qué ETF (SMH, SOXX, XSD o UCITS) encaja mejor con tu residencia fiscal y horizonte? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es el ETF de semiconductores más grande del mundo?",
+      "a": "VanEck Semiconductor ETF (SMH) encabeza el patrimonio bajo gestión y volumen diario global, seguido de iShares Semiconductor ETF (SOXX)."
+    },
+    {
+      "q": "¿Qué ETF de semiconductores puedo comprar desde España con normativa UCITS?",
+      "a": "Los más líquidos en bolsas europeas son VanEck Semiconductor UCITS ETF (VVSM/SMGB), iShares MSCI Global Semiconductors UCITS (SEMI) y HSBC Nasdaq Global Semiconductor UCITS (HNSC)."
+    },
+    {
+      "q": "¿Por qué no sirve SOXL para mantener 5 años como ahorro pasivo?",
+      "a": "Porque SOXL reajusta su apalancamiento 3x cada día; en fases volátiles o laterales, las subidas y bajadas simétricas generan un deterioro matemático compuesto conocido como volatility decay."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el índice SOX y los índices de SMH o SOXX?",
+      "a": "El índice PHLX SOX agrupa 30 valores listados en EE. UU. (replicado por SOXQ), mientras que SMH sigue el índice MVIS 25 y SOXX sigue actualmente el ICE Semiconductor Index."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Nasdaq PHLX Semiconductor Index (SOX)",
+      "url": "https://www.nasdaq.com/market-activity/index/sox"
+    },
+    {
+      "label": "VanEck / iShares / Invesco Official ETF Fact Sheets",
+      "url": "https://www.vaneck.com/"
+    }
+  ],
+  "related": [
+    "/etfs-e-indices-semiconductores/indice-phlx-semiconductor-sox-que-es-composicion/",
+    "/etfs-e-indices-semiconductores/indice-msci-acwi-semiconductors-and-equipment/",
+    "/etfs-e-indices-semiconductores/correlacion-historica-sox-con-nasdaq-100-y-sp-500/",
+    "/etfs-e-indices-semiconductores/venta-puts-cash-secured-en-etfs-semiconductores/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/etfs-e-indices-semiconductores.webp"
+}

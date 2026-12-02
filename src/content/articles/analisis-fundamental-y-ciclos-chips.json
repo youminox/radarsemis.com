@@ -1,0 +1,138 @@
+{
+  "slug": "analisis-fundamental-y-ciclos-chips",
+  "pillar": "analisis-fundamental-y-ciclos-chips",
+  "path": "/analisis-fundamental-y-ciclos-chips/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "analisis fundamental de acciones de semiconductores",
+  "title": "Análisis Fundamental de Semiconductores: Ciclo del Silicio, Inventarios DOI y Valoración",
+  "seoTitle": "Análisis Fundamental de Semiconductores: Ciclo del Silicio,…",
+  "metaDescription": "Análisis fundamental de acciones de semiconductores: Ciclo del Silicio, días de inventario DOI, CapEx WFE, lectura de 10-K y valoración por FCF.",
+  "excerpt": "Método institucional para valorar acciones de chips sin caer en la trampa del PER cíclico: inventarios, márgenes brutos, SBC y ventas de TSMC.",
+  "quickAnswer": "Valorar acciones de semiconductores exige medir **Días de Inventario (DOI)**, **margen bruto secuencial**, **intensidad WFE / CapEx** de fundiciones e hiperescaladores, **flujo de caja libre ajustado por SBC** y riesgos de concentración en los informes **10-K y 20-F**.",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 85mm f/2.0 crisp shallow depth-of-field close-up, showing financial analyst workspace analyzing 10-K SEC balance sheet tables and semiconductor inventory cycle curves on laptop, set against anti-static ESD silicon mat and precision engineering test bench under crisp 5000K R&D laboratory overhead illumination. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Análisis Fundamental de Semiconductores: Ciclo del Silicio, Inventarios DOI y Valoración"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El error número uno de quienes llegan al sector de semiconductores desde empresas de software SaaS o consumo estable consiste en **aplicar múltiplos estáticos de PER sin ubicar el punto exacto del Ciclo del Silicio**. En los chips, una acción de memoria puede parecer carísima justo cuando empieza su gran rally alcista —porque los beneficios están deprimidos en el suelo del ciclo— y extremadamente barata a PER 7x en el pico máximo de ingresos antes de una corrección."
+    },
+    {
+      "type": "h2",
+      "text": "El tablero de mando fundamental del inversor en semiconductores"
+    },
+    {
+      "type": "p",
+      "text": "Combinar las cifras contables trimestrales de la SEC con estadísticas mensuales adelantadas de ventas de fundición y envíos mundiales de la SIA permite anticipar giros del ciclo antes de que queden reflejados en el consenso de beneficios."
+    },
+    {
+      "type": "table",
+      "caption": "Indicadores adelantados y métricas institucionales para valorar semiconductores",
+      "headers": [
+        "Métrica Clave",
+        "Fórmula / Umbral",
+        "Qué Señal Emite",
+        "Dónde Se Encuentra"
+      ],
+      "rows": [
+        [
+          "Días de Inventario (DOI)",
+          "(Inventario / COGS trimestral) × 91.25",
+          "Subida brusca de DOI + caída de guía alerta desaceleración",
+          "Balance y Estado de Resultados 10-Q"
+        ],
+        [
+          "Margen Bruto Secuencial",
+          "Beneficio Bruto / Ingresos (%)",
+          "Expansión valida poder de precios; compresión alerta exceso de oferta",
+          "Cuenta de Pérdidas y Ganancias 10-Q"
+        ],
+        [
+          "Ingresos Mensuales Día 10",
+          "Reporte mensual TSMC y cadena Taiwán",
+          "Adelanta el pulso global 6 semanas antes del cierre de trimestre",
+          "Relación con Inversores TSMC / TWSE"
+        ],
+        [
+          "CapEx de Hiperescaladores",
+          "CapEx combinado MSFT, GOOGL, META, AMZN",
+          "Sustenta o frena la demanda de GPUs IA, HBM y óptica 800G",
+          "Reportes trimestrales Big Tech"
+        ],
+        [
+          "Flujo de Caja Libre Ajustado",
+          "OCF − CapEx − Compensación en Acciones (SBC)",
+          "Mide creación real de riqueza por acción sin dilución oculta",
+          "Estado de Flujos de Efectivo 10-K/10-Q"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar las trampas contables y cíclicas del 10-K"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "La paradoja cíclica y el riesgo de concentración",
+      "text": "Nunca confíes únicamente en el beneficio ajustado (Non-GAAP) si la empresa omite gastos recurrentes de compensación en acciones (SBC) que superan el 15 % del flujo operativo. Igualmente, revisa la sección de *Risk Factors* y *Note on Geographic & Customer Concentration*: perder un único cliente que representa el 25 % de las ventas reconfigura la valoración de la noche a la mañana."
+    },
+    {
+      "type": "h2",
+      "text": "Ruta de aprendizaje fundamental en RadarSemis"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Domina la física detrás de los números:** cruza márgenes y CapEx con [cadena de suministro y EUV](/cadena-de-suministro-y-fabricacion/).",
+        "**Elige los mejores modelos de negocio:** contrasta métricas en [empresas de semiconductores](/empresas-semiconductores/) y [comparativas cara a cara](/comparativas-acciones-chips/).",
+        "**Sincroniza el timing:** combina tesis fundamental sólida con las estadísticas de [trading y estacionalidad bursátil](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas calcular métricas como Días de Inventario, margen bruto o leer un riesgo del 10-K de alguna empresa? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se calculan los Días de Inventario (DOI) en una empresa de chips?",
+      "a": "Se divide el inventario al cierre del trimestre entre el coste de los bienes vendidos (COGS) del trimestre y se multiplica por 91.25 días."
+    },
+    {
+      "q": "¿Por qué un PER muy bajo puede ser señal de peligro en semiconductores?",
+      "a": "En subsectores muy cíclicos como la memoria DRAM o equipos básicos, un PER aparentemente bajísimo suele ocurrir en el pico máximo de ganancias justo antes de que caigan los precios y beneficios."
+    },
+    {
+      "q": "¿Qué es la compensación basada en acciones (SBC) y cómo afecta?",
+      "a": "Es el pago en acciones a empleados; aunque no salga en efectivo ese trimestre, diluye al accionista o exige gastar caja en recompras para neutralizarla."
+    },
+    {
+      "q": "¿Por qué todo analista vigila el día 10 de cada mes?",
+      "a": "Porque las cotizadas de Taiwán como TSMC y MediaTek están obligadas por ley a publicar sus ingresos mensuales exactos dentro de los primeros 10 días del mes siguiente."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SEC EDGAR — Corporate Filings Database",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    },
+    {
+      "label": "World Semiconductor Trade Statistics (WSTS)",
+      "url": "https://www.wsts.org/"
+    }
+  ],
+  "related": [
+    "/analisis-fundamental-y-ciclos-chips/como-funciona-el-ciclo-del-silicio-4-fases/",
+    "/analisis-fundamental-y-ciclos-chips/retorno-sobre-inversion-ia-roi-nube-sostenibilidad-gasto/",
+    "/analisis-fundamental-y-ciclos-chips/transcripts-earnings-call-preguntas-analistas-claves/",
+    "/analisis-fundamental-y-ciclos-chips/impacto-regulaciones-ambientales-pfas-quimicos-fabs/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/analisis-fundamental-y-ciclos-chips.webp"
+}

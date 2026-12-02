@@ -1,0 +1,123 @@
+{
+  "slug": "barometro-de-enero-si-enero-sube-sube-el-ano",
+  "pillar": "trading-y-estacionalidad-bursatil",
+  "path": "/trading-y-estacionalidad-bursatil/barometro-de-enero-si-enero-sube-sube-el-ano/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "barometro de enero en bolsa probabilidad",
+  "title": "El Barómetro de Enero en el S&P 500 y Nasdaq: ¿Predice Realmente el Resto del Año Bursátil?",
+  "seoTitle": "El Barómetro de Enero en el S&P 500 y Nasdaq: ¿Predice Realmente…",
+  "metaDescription": "Estudio cuantitativo y guía práctica sobre El Barómetro de Enero en el S&P 500 y Nasdaq: ¿Predice Realmente el Resto del Año Bur: estadísticas reales de.",
+  "excerpt": "Datos históricos multidecadales y reglas objetivas de ejecución sobre El Barómetro de Enero en el S&P 500 y Nasdaq enfocadas en inversores y swing traders.",
+  "quickAnswer": "En las últimas décadas verificadas por RadarSemis, **Enero** registró: **IXIC 50 años: +33 / -17 (66.0 % positivo, media +2.31 %)** en Nasdaq, **DJI 33 años: +19 / -14 (57.6 %, media +0.23 %)** en Dow Jones y **SOX 31 años: +18 / -13 (58.1 %, media +3.31 %)** en semiconductores (SOX).",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using elevated three-quarter workspace perspective, showing financial trading workstation screen displaying statistical probability matrices and historical Nasdaq candlestick performance, set against anti-static ESD silicon mat and precision engineering test bench under crisp 5000K R&D laboratory overhead illumination. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "El Barómetro de Enero en el S&P 500 y Nasdaq: ¿Predice Realmente el Resto del Año Bursátil?"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Analizar **El Barómetro de Enero en el S&P 500 y Nasdaq: ¿Predice Realmente el Resto del Año Bursátil?** con datos históricos reales elimina los mitos populares de Wall Street y coloca probabilidades verificables sobre la mesa. Al medir cuántos cierres positivos frente a negativos acumularon el **Nasdaq Composite (50 años, 1976–2025)**, el **Dow Jones (34 años)** y el índice **PHLX Semiconductor (SOX, 31 años)** durante **Enero**, los operadores descubren patrones claros de liquidez institucional y rotación."
+    },
+    {
+      "type": "h2",
+      "text": "Conteo histórico verificado de Enero en Nasdaq, Dow Jones y SOX"
+    },
+    {
+      "type": "p",
+      "text": "Los registros acumulados en nuestra base estadística permiten contrastar cómo se ha comportado Enero tanto en el mercado amplio estadounidense como en el subsector más volátil de microchips."
+    },
+    {
+      "type": "table",
+      "caption": "Estadística histórica multidecadal de Enero en Wall Street (series reales RadarSemis)",
+      "headers": [
+        "Índice Bursátil",
+        "Historial Medido (Positivos vs Negativos)",
+        "Implicación Operativa"
+      ],
+      "rows": [
+        [
+          "Nasdaq Composite (IXIC)",
+          "IXIC 50 años: +33 / -17 (66.0 % positivo, media +2.31 %)",
+          "Termómetro principal de tecnología y megacaps de IA"
+        ],
+        [
+          "Dow Jones Industrial (DJI)",
+          "DJI 33 años: +19 / -14 (57.6 %, media +0.23 %)",
+          "Referencia de amplitud e industriales de gran capitalización"
+        ],
+        [
+          "PHLX Semiconductor (SOX)",
+          "SOX 31 años: +18 / -13 (58.1 %, media +3.31 %)",
+          "Mayor apalancamiento direccional en fabricantes y diseño de chips"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dinámica semanal dentro de Enero y factores estacionales"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "Lectura cuantitativa de Enero",
+      "text": "Incluso dentro de meses históricamente favorables, las distintas semanas del mes se comportan de forma asimétrica debido a los **flujos automáticos de aportación 401(k)** en los primeros días hábiles, los **vencimientos mensuales de opciones (OpEx)** en el tercer viernes y el rebalanceo de final de mes. En nuestro [laboratorio interactivo de estadísticas](/estadisticas-mercado/) puedes revisar cada una de las 4 semanas por separado."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo integrar este sesgo histórico en tu plan de trading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Combina estacionalidad con tendencia de precio:** un sesgo alcista tiene mucha más tracción cuando el SOX cotiza por encima de su media móvil de 21 y 50 días.",
+        "**Respeta las semanas OpEx y datos macro FOMC/CPI:** los vencimientos de opciones y decisiones de tipos pueden acelerar los movimientos intradía.",
+        "**Dimensiona por ATR real:** las acciones de chips duplican la volatilidad del S&P 500; ajusta el tamaño de posición para no arriesgar más del 1 % de tu capital por operación.",
+        "**Revisa también meses vecinos:** contrasta el cierre anterior y posterior desde la [guía general de estacionalidad](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres consultar semana a semana las probabilidades históricas de este mes en Nasdaq, Dow y SOX? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se miden las probabilidades históricas en RadarSemis.com?",
+      "a": "Calculamos el retorno entre el cierre anterior y el cierre final de cada mes, semana o evento sobre series reales de hasta 50 años en IXIC/SPX y 31–34 años en SOX/DJI."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre media y mediana en estadística bursátil?",
+      "a": "La media aritmética puede verse arrastrada por un año extremo (como 2000 o 2008), mientras que la mediana muestra el retorno típico central que vivió el mercado en el 50 % de los años."
+    },
+    {
+      "q": "¿Qué importancia tiene el tamaño de la muestra?",
+      "a": "Cuantas más décadas o episodios independientes contenga una serie (idealmente >30 observaciones), más robusto es su valor orientativo frente al azar."
+    },
+    {
+      "q": "¿Dónde encuentro libros recomendados sobre estacionalidad y trading cuantitativo?",
+      "a": "En nuestro silo especializado de libros de bolsa y semiconductores en Amazon, donde analizamos obras como el Stock Trader's Almanac y Advances in Financial Machine Learning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RadarSemis Quantitative Seasonality Database",
+      "url": "https://radarsemis.com/estadisticas-mercado/"
+    },
+    {
+      "label": "Stock Trader's Almanac Historical Methodology",
+      "url": "https://stocktradersalmanac.com/"
+    }
+  ],
+  "related": [
+    "/trading-y-estacionalidad-bursatil/",
+    "/trading-y-estacionalidad-bursatil/ciclo-presidencial-eeuu-ano-1-post-electoral-bolsa/",
+    "/trading-y-estacionalidad-bursatil/ciclo-presidencial-eeuu-ano-2-midterm-suelos-historicos/",
+    "/trading-y-estacionalidad-bursatil/rupturas-bases-vcp-contraccion-volatilidad-acciones-ia/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/barometro-de-enero-si-enero-sube-sube-el-ano.webp"
+}

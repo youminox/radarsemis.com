@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "empresas-semiconductores",
+    "name": "Empresas de Semiconductores",
+    "shortName": "Empresas",
+    "icon": "chip",
+    "targetCount": 120,
+    "description": "Análisis estructural de modelos de negocio, fosos defensivos (moat), ingresos por segmento y riesgos cíclicos de las 60 principales cotizadas globales de chips."
+  },
+  {
+    "slug": "comparativas-acciones-chips",
+    "name": "Comparativas de Acciones de Chips",
+    "shortName": "Comparativas",
+    "icon": "scale",
+    "targetCount": 100,
+    "description": "Duelos directos entre compañías y ETFs del ecosistema semiconductor: márgenes brutos, liderazgo tecnológico, ROIC, valoración y exposición a IA."
+  },
+  {
+    "slug": "etfs-e-indices-semiconductores",
+    "name": "ETFs e Índices de Semiconductores",
+    "shortName": "ETFs & Índices",
+    "icon": "chart",
+    "targetCount": 70,
+    "description": "Guías completas sobre el índice PHLX Semiconductor (SOX), SMH, SOXX, XSD, ETFs UCITS europeos, vehículos apalancados y metodologías de ponderación."
+  },
+  {
+    "slug": "cadena-de-suministro-y-fabricacion",
+    "name": "Cadena de Suministro y Fabricación",
+    "shortName": "Fabricación EUV",
+    "icon": "wafer",
+    "targetCount": 90,
+    "description": "Cómo se fabrica un chip de vanguardia: litografía EUV y High-NA, nodos de 2nm GAAFET, empaquetado CoWoS, chiplets, obleas de 300mm, EDA, SiC y GaN."
+  },
+  {
+    "slug": "analisis-fundamental-y-ciclos-chips",
+    "name": "Análisis Fundamental y Ciclos",
+    "shortName": "Fundamental",
+    "icon": "compass",
+    "targetCount": 85,
+    "description": "Métricas institucionales para valorar semiconductores: Ciclo del Silicio, días de inventario (DOI), inversión WFE, Book-to-Bill, geopolítica y lectura de 10-K."
+  },
+  {
+    "slug": "trading-y-estacionalidad-bursatil",
+    "name": "Trading y Estacionalidad Bursátil",
+    "shortName": "Estacionalidad",
+    "icon": "calendar",
+    "targetCount": 85,
+    "description": "Patrones cuantitativos históricos en Dow Jones, Nasdaq y SOX: semanas OpEx, ciclo presidencial de EE. UU., gaps de resultados trimestrales y gestión de riesgo."
+  },
+  {
+    "slug": "tarjetas-graficas-ia-y-workstations",
+    "name": "Tarjetas Gráficas IA y Workstations",
+    "shortName": "GPUs & IA",
+    "icon": "gpu",
+    "targetCount": 95,
+    "description": "Comparativas y guías de compra en Amazon de GPUs NVIDIA GeForce RTX y AMD Radeon para IA local, CUDA, inferencia de LLMs y estaciones cuantitativas."
+  },
+  {
+    "slug": "procesadores-cpus-y-mini-pcs",
+    "name": "Procesadores CPUs y Mini PCs",
+    "shortName": "CPUs & Mini PCs",
+    "icon": "cpu",
+    "targetCount": 85,
+    "description": "Selección técnica en Amazon de procesadores AMD Ryzen, Threadripper, Intel Core Ultra y terminales Mini PC silenciosos para escritorios de 3 y 4 monitores."
+  },
+  {
+    "slug": "memorias-hbm-ddr5-y-almacenamiento-nvme",
+    "name": "Memorias DDR5 y Almacenamiento NVMe",
+    "shortName": "Memoria & SSD",
+    "icon": "memory",
+    "targetCount": 75,
+    "description": "Del negocio DRAM/NAND de Micron, Samsung y SK Hynix a tu estación de trabajo: unidades SSD NVMe PCIe 5.0/4.0, kits RAM DDR5 y respaldo NAS seguro."
+  },
+  {
+    "slug": "monitores-y-setup-para-traders",
+    "name": "Monitores y Setup para Traders",
+    "shortName": "Setup Trading",
+    "icon": "monitor",
+    "targetCount": 80,
+    "description": "Equipamiento ergonómico de alto rendimiento en Amazon: monitores ultrawide 49 pulgadas, paneles 4K IPS, brazos VESA, Stream Deck y respaldo eléctrico UPS."
+  },
+  {
+    "slug": "kits-fpga-edge-ai-y-laboratorio",
+    "name": "Kits FPGA, Edge AI y Laboratorio",
+    "shortName": "Edge AI & Lab",
+    "icon": "lab",
+    "targetCount": 55,
+    "description": "Placas de desarrollo NVIDIA Jetson Orin, aceleradores NPU, tarjetas FPGA AMD/Xilinx y Altera, osciloscopios digitales y herramientas de ingeniería electrónica."
+  },
+  {
+    "slug": "libros-semiconductores-bolsa-y-quant",
+    "name": "Libros de Semiconductores, Bolsa y Quant",
+    "shortName": "Libros & Quant",
+    "icon": "book",
+    "targetCount": 60,
+    "description": "Biblioteca esencial en Amazon para inversores tecnológicos: historia geopolítica del chip, almanaques bursátiles, finanzas cuantitativas y psicotrading."
+  }
+]

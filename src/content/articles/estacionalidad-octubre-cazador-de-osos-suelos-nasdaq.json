@@ -1,0 +1,123 @@
+{
+  "slug": "estacionalidad-octubre-cazador-de-osos-suelos-nasdaq",
+  "pillar": "trading-y-estacionalidad-bursatil",
+  "path": "/trading-y-estacionalidad-bursatil/estacionalidad-octubre-cazador-de-osos-suelos-nasdaq/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "estacionalidad octubre en bolsa suelos historicos",
+  "title": "Estacionalidad de Octubre en Wall Street: Fama de Crashes pero Mes Clave de Giros Alcistas",
+  "seoTitle": "Estacionalidad de Octubre en Wall Street: Fama de Crashes pero…",
+  "metaDescription": "Estudio cuantitativo y guía práctica sobre Estacionalidad de Octubre en Wall Street: Fama de Crashes pero Mes Clave de Giros Alc: estadísticas reales de.",
+  "excerpt": "Datos históricos multidecadales y reglas objetivas de ejecución sobre Estacionalidad de Octubre en Wall Street enfocadas en inversores y swing traders.",
+  "quickAnswer": "En las últimas décadas verificadas por RadarSemis, **Octubre** registró: **IXIC 50 años: +27 / -23 (54.0 %, media +0.52 %)** en Nasdaq, **DJI 34 años: +22 / -12 (64.7 %, media +1.75 %)** en Dow Jones y **SOX 31 años: +18 / -13 (58.1 %, media +1.94 %)** en semiconductores (SOX).",
+  "readingMinutes": 8,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using 50mm f/1.8 natural editorial studio perspective, showing financial trading workstation screen displaying statistical probability matrices and historical Nasdaq candlestick performance, set against polished optical marble and structured oak office tabletop under natural morning daylight through large studio windows. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Estacionalidad de Octubre en Wall Street: Fama de Crashes pero Mes Clave de Giros Alcistas"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Analizar **Estacionalidad de Octubre en Wall Street: Fama de Crashes pero Mes Clave de Giros Alcistas** con datos históricos reales elimina los mitos populares de Wall Street y coloca probabilidades verificables sobre la mesa. Al medir cuántos cierres positivos frente a negativos acumularon el **Nasdaq Composite (50 años, 1976–2025)**, el **Dow Jones (34 años)** y el índice **PHLX Semiconductor (SOX, 31 años)** durante **Octubre**, los operadores descubren patrones claros de liquidez institucional y rotación."
+    },
+    {
+      "type": "h2",
+      "text": "Conteo histórico verificado de Octubre en Nasdaq, Dow Jones y SOX"
+    },
+    {
+      "type": "p",
+      "text": "Los registros acumulados en nuestra base estadística permiten contrastar cómo se ha comportado Octubre tanto en el mercado amplio estadounidense como en el subsector más volátil de microchips."
+    },
+    {
+      "type": "table",
+      "caption": "Estadística histórica multidecadal de Octubre en Wall Street (series reales RadarSemis)",
+      "headers": [
+        "Índice Bursátil",
+        "Historial Medido (Positivos vs Negativos)",
+        "Implicación Operativa"
+      ],
+      "rows": [
+        [
+          "Nasdaq Composite (IXIC)",
+          "IXIC 50 años: +27 / -23 (54.0 %, media +0.52 %)",
+          "Termómetro principal de tecnología y megacaps de IA"
+        ],
+        [
+          "Dow Jones Industrial (DJI)",
+          "DJI 34 años: +22 / -12 (64.7 %, media +1.75 %)",
+          "Referencia de amplitud e industriales de gran capitalización"
+        ],
+        [
+          "PHLX Semiconductor (SOX)",
+          "SOX 31 años: +18 / -13 (58.1 %, media +1.94 %)",
+          "Mayor apalancamiento direccional en fabricantes y diseño de chips"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dinámica semanal dentro de Octubre y factores estacionales"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "Lectura cuantitativa de Octubre",
+      "text": "Incluso dentro de meses históricamente favorables, las distintas semanas del mes se comportan de forma asimétrica debido a los **flujos automáticos de aportación 401(k)** en los primeros días hábiles, los **vencimientos mensuales de opciones (OpEx)** en el tercer viernes y el rebalanceo de final de mes. En nuestro [laboratorio interactivo de estadísticas](/estadisticas-mercado/) puedes revisar cada una de las 4 semanas por separado."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo integrar este sesgo histórico en tu plan de trading"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Combina estacionalidad con tendencia de precio:** un sesgo alcista tiene mucha más tracción cuando el SOX cotiza por encima de su media móvil de 21 y 50 días.",
+        "**Respeta las semanas OpEx y datos macro FOMC/CPI:** los vencimientos de opciones y decisiones de tipos pueden acelerar los movimientos intradía.",
+        "**Dimensiona por ATR real:** las acciones de chips duplican la volatilidad del S&P 500; ajusta el tamaño de posición para no arriesgar más del 1 % de tu capital por operación.",
+        "**Revisa también meses vecinos:** contrasta el cierre anterior y posterior desde la [guía general de estacionalidad](/trading-y-estacionalidad-bursatil/)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres consultar semana a semana las probabilidades históricas de este mes en Nasdaq, Dow y SOX? Pregunta al Analista IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo se miden las probabilidades históricas en RadarSemis.com?",
+      "a": "Calculamos el retorno entre el cierre anterior y el cierre final de cada mes, semana o evento sobre series reales de hasta 50 años en IXIC/SPX y 31–34 años en SOX/DJI."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre media y mediana en estadística bursátil?",
+      "a": "La media aritmética puede verse arrastrada por un año extremo (como 2000 o 2008), mientras que la mediana muestra el retorno típico central que vivió el mercado en el 50 % de los años."
+    },
+    {
+      "q": "¿Qué importancia tiene el tamaño de la muestra?",
+      "a": "Cuantas más décadas o episodios independientes contenga una serie (idealmente >30 observaciones), más robusto es su valor orientativo frente al azar."
+    },
+    {
+      "q": "¿Dónde encuentro libros recomendados sobre estacionalidad y trading cuantitativo?",
+      "a": "En nuestro silo especializado de libros de bolsa y semiconductores en Amazon, donde analizamos obras como el Stock Trader's Almanac y Advances in Financial Machine Learning."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RadarSemis Quantitative Seasonality Database",
+      "url": "https://radarsemis.com/estadisticas-mercado/"
+    },
+    {
+      "label": "Stock Trader's Almanac Historical Methodology",
+      "url": "https://stocktradersalmanac.com/"
+    }
+  ],
+  "related": [
+    "/trading-y-estacionalidad-bursatil/",
+    "/trading-y-estacionalidad-bursatil/comparativa-noviembre-vs-diciembre-en-bolsa-estadistica/",
+    "/trading-y-estacionalidad-bursatil/primera-semana-de-cada-mes-flujos-fondos-pensiones/",
+    "/trading-y-estacionalidad-bursatil/operar-dato-ventas-mensuales-tsmc-dia-10-apertura/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/estacionalidad-octubre-cazador-de-osos-suelos-nasdaq.webp"
+}

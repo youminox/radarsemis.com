@@ -1,0 +1,153 @@
+{
+  "slug": "empresas-semiconductores",
+  "pillar": "empresas-semiconductores",
+  "path": "/empresas-semiconductores/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "empresas de semiconductores en bolsa",
+  "title": "Empresas de Semiconductores en Bolsa: Guía Completa de las 60 Cotizadas Líderes",
+  "seoTitle": "Empresas de Semiconductores en Bolsa: Guía Completa de las 60…",
+  "metaDescription": "Guía de las 60 principales empresas de semiconductores en bolsa: modelos fabless, foundry, equipos WFE, EDA, memoria HBM y fosos defensivos.",
+  "excerpt": "Mapa completo de las compañías cotizadas que diseñan, fabrican y prueban los semiconductores del mundo, clasificadas por margen bruto, foso tecnológico y riesgo cíclico.",
+  "quickAnswer": "Invertir en acciones de semiconductores exige distinguir entre seis modelos con economía radicalmente distinta: **EDA/IP** (márgenes >80 % y alta recurrencia), **fabless IA** (**NVDA, AVGO, AMD**), **equipos WFE** (**ASML, AMAT, LRCX, KLAC**), **fundiciones** (**TSMC**), **analógicos IDM** (**TXN, ADI**) y **memoria HBM/DRAM** (**Micron, SK Hynix**).",
+  "readingMinutes": 9,
+  "image": {
+    "prompt": "Authentic editorial photography shot on full-frame camera using elevated three-quarter workspace perspective, showing panoramic architectural view of a high-tech semiconductor corporate campus and cleanroom silicon wafer inspection facility, set against minimalist Scandinavian studio surface with clean cable routing under natural morning daylight through large studio windows. Genuine real-world textures and physical proportions, zero text, zero letters, zero numbers, zero logos, zero watermarks.",
+    "alt": "Empresas de Semiconductores en Bolsa: Guía Completa de las 60 Cotizadas Líderes"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El sector de los semiconductores no es un bloque homogéneo donde todas las acciones ganan dinero de la misma manera. Entre un diseñador **fabless** como [NVIDIA](/empresas-semiconductores/acciones-nvidia-modelo-de-negocio-y-foso-defensivo/) que supera el 72 % de margen bruto sin poseer fábricas, un monopolio europeo de maquinaria óptica como [ASML](/empresas-semiconductores/acciones-asml-modelo-de-negocio-y-foso-defensivo/) y una fundición de capital intensivo como [TSMC](/empresas-semiconductores/acciones-tsmc-modelo-de-negocio-y-foso-defensivo/), cambian radicalmente el ROIC, la ciclicidad y la sensibilidad a las tasas de interés."
+    },
+    {
+      "type": "h2",
+      "text": "Los seis modelos de negocio que cotizan en bolsa dentro del silicio"
+    },
+    {
+      "type": "p",
+      "text": "Para posicionarte con criterio frente a otros inversores de Wall Street, primero debes ubicar cada compañía dentro de su eslabón real de la cadena de valor. En esta guía pilar reunimos los análisis estructurados de las **60 principales empresas cotizadas del ecosistema global**, separando claramente su foso defensivo tecnológico de la salud cíclica de sus ingresos y márgenes."
+    },
+    {
+      "type": "table",
+      "caption": "Radiografía comparativa de los modelos empresariales cotizados en el ecosistema de semiconductores",
+      "headers": [
+        "Eslabón Industrial",
+        "Empresas Representativas",
+        "Margen Bruto Típico",
+        "Sensibilidad al Ciclo"
+      ],
+      "rows": [
+        [
+          "Software EDA & IP",
+          "Synopsys (SNPS), Cadence (CDNS), ARM (ARM)",
+          "79 % – 96 %",
+          "Muy baja (ligado a presupuestos de I+D)"
+        ],
+        [
+          "Diseñadores Fabless IA / Redes",
+          "NVIDIA (NVDA), Broadcom (AVGO), AMD, Marvell",
+          "52 % – 76 %",
+          "Media-Alta (ligado a CapEx Cloud IA)"
+        ],
+        [
+          "Equipos de Oblea WFE & Litografía",
+          "ASML, Applied Materials, Lam Research, KLA",
+          "46 % – 63 %",
+          "Media (amortiguada por base instalada y servicios)"
+        ],
+        [
+          "Fundiciones (Pure-Play Foundry)",
+          "TSMC (TSM), UMC, GlobalFoundries (GFS)",
+          "30 % – 58 %",
+          "Media-Alta (apalancamiento operativo por utilización)"
+        ],
+        [
+          "Analógicos & Potencia (IDM)",
+          "Texas Instruments (TXN), Analog Devices, onsemi",
+          "46 % – 66 %",
+          "Ciclo industrial y automotriz más gradual"
+        ],
+        [
+          "Memoria HBM / DRAM / NAND",
+          "Micron (MU), SK Hynix, Samsung DS",
+          "15 % – 50 %",
+          "Extrema (ciclos de precios spot y bit growth)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué analizamos cada empresa desde dos ángulos sin solapamientos"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "title": "Doble cobertura por cotizada en RadarSemis.com",
+      "text": "Cada una de las principales compañías del sector cuenta con dos análisis complementarios e independientes: uno centrado en su **modelo de negocio, ventaja competitiva y foso defensivo (moat)**, y otro enfocado exclusivamente en su **estructura de ingresos, márgenes brutos, intensidad de CapEx y riesgos cíclicos**. Así evitamos mezclar tesis tecnológica de largo plazo con valoración táctica trimestral."
+    },
+    {
+      "type": "h2",
+      "text": "Criterios esenciales antes de incorporar una acción de chips a tu watchlist"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Poder de fijación de precios real:** comprueba si la compañía lidera un duopolio o monopolio de facto (como EUV en ASML o herramientas EDA) o si compite por volumen en nodos maduros.",
+        "**Dependencia geográfica y regulatoria:** revisa en los formularios 10-K o 20-F qué porcentaje de ingresos proviene de China continental y qué exposición física tiene a Taiwán.",
+        "**Disciplina de flujo de caja libre (FCF):** descuenta la compensación en acciones (SBC) y verifica en qué fase de inversión en fábricas se encuentra el negocio.",
+        "**Complementa con comparativas y análisis de ciclo:** tras estudiar la empresa en solitario, contrasta su perfil en [comparativas cara a cara de chips](/comparativas-acciones-chips/) y verifica las métricas de [días de inventario y ciclo del silicio](/analisis-fundamental-y-ciclos-chips/)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Si prefieres diversificación sectorial frente a riesgo individual de resultados trimestrales, recuerda que en [nuestra guía de ETFs e índices SOX, SMH y SOXX](/etfs-e-indices-semiconductores/) comparamos cómo pondera cada fondo a estas mismas 60 compañías."
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas analizar el moat, los ingresos o la exposición a IA de un ticker específico ahora mismo?"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es la diferencia principal entre una empresa fabless y una IDM o foundry?",
+      "a": "Las empresas fabless (NVIDIA, AMD, Broadcom, Qualcomm) diseñan la arquitectura y el software del chip pero subcontratan la fabricación física a fundiciones como TSMC. Las IDM (Intel, Texas Instruments, Micron) diseñan y fabrican en plantas propias."
+    },
+    {
+      "q": "¿Qué empresas tienen el foso defensivo más sólido de toda la cadena del chip?",
+      "a": "ASML en litografía EUV (100 % de cuota mundial), el duopolio Synopsys/Cadence en software EDA y TSMC en fundición sub-5nm combinada con empaquetado CoWoS ostentan las barreras técnicas y de capital más difíciles de replicar."
+    },
+    {
+      "q": "¿Qué eslabón sufre más volatilidad en fases recesivas?",
+      "a": "La memoria pura (DRAM/NAND) y los subproveedores pequeños de equipos suelen experimentar las oscilaciones porcentuales más bruscas de beneficios, mientras que el software EDA e IP resiste con mayor estabilidad."
+    },
+    {
+      "q": "¿Es mejor invertir en acciones individuales o en ETFs como SMH o SOXX?",
+      "a": "Las acciones individuales capturan el liderazgo concentrado pero asumen riesgo de ejecución trimestral o pérdida de cuota en un nodo; los ETFs diversifican ese riesgo idiosincrático manteniendo exposición al crecimiento secular del silicio."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Semiconductor Industry Association (SIA) — Industry Factbook",
+      "url": "https://www.semiconductors.org/"
+    },
+    {
+      "label": "SEC EDGAR — Filings 10-K y 20-F de Semiconductores",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    },
+    {
+      "label": "Nasdaq PHLX Semiconductor Index (SOX)",
+      "url": "https://www.nasdaq.com/market-activity/index/sox"
+    }
+  ],
+  "related": [
+    "/empresas-semiconductores/acciones-nvidia-modelo-de-negocio-y-foso-defensivo/",
+    "/empresas-semiconductores/invertir-en-marvell-technology-ingresos-margenes-y-riesgos-ciclicos/",
+    "/empresas-semiconductores/acciones-skyworks-solutions-modelo-de-negocio-y-foso-defensivo/",
+    "/empresas-semiconductores/invertir-en-united-microelectronics-ingresos-margenes-y-riesgos-ciclicos/"
+  ],
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "imageUrl": "/img/articulos/empresas-semiconductores.webp"
+}
