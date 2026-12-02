@@ -117,7 +117,7 @@ export default function MarketSeasonalityLab({
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-emerald-300">
-              📊 Cron Semanal Cuantitativo · Hasta 50 Años de Historia Real
+              📊 Radar Semanal Cuantitativo · Hasta 50 Años de Historia Real
             </span>
             <SplitHeading
               text="¿Cuántas veces cerró en positivo o en negativo"

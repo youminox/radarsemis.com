@@ -133,7 +133,7 @@ export default function ArticleLayout({ a }: { a: Article }) {
             >
               <div>
                 <Link href={`/${cat.slug}/`} className="eyebrow hover:underline">
-                  {a.isPillar ? `Guía Pilar · ${cat.name}` : cat.name}
+                  {a.isPillar ? `Guía Principal · ${cat.name}` : cat.name}
                 </Link>
                 <h1 className="mt-3 text-[2rem] font-extrabold leading-[1.06] sm:text-5xl text-fxink">
                   {a.title}

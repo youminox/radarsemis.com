@@ -58,7 +58,7 @@ export default function LiveNewsDesk({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <span className="eyebrow">
-              Redacción Automatizada · Mañana (07:00) y Tarde (16:30)
+              Cobertura Diaria · Edición Mañana (07:00) y Tarde (16:30)
             </span>
             <SplitHeading
               text="Mesa de Noticias de"

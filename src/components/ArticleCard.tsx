@@ -18,7 +18,7 @@ export default function ArticleCard({ a }: { a: Article }) {
             className="object-cover transition duration-500 group-hover:scale-105"
           />
           <span className="absolute left-3 top-3 rounded-full bg-[#061222]/85 px-2.5 py-1 text-[11px] font-bold text-sky-300 backdrop-blur-sm">
-            {a.isPillar ? "Guía Pilar" : cat?.shortName || "Análisis"}
+            {a.isPillar ? "Guía Principal" : cat?.shortName || "Análisis"}
           </span>
         </Link>
       )}

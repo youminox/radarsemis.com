@@ -240,7 +240,7 @@ export default function Hero({ heroImg }: { heroImg: string }) {
             {[
               ["6 / día", "Crónicas", "Mañana y tarde"],
               ["50 años", "Series", "Dow · Nasdaq · SOX"],
-              ["1,000", "Análisis", "Cero canibalización"],
+              ["1,000+", "Guías", "Bolsa y hardware IA"],
             ].map(([v, u, l], i) => (
               <li
                 key={l}
@@ -294,7 +294,7 @@ export default function Hero({ heroImg }: { heroImg: string }) {
 
             <div
               className="price-badge -right-2 -top-5 sm:right-2 sm:-top-6"
-              aria-label="6 noticias diarias de semiconductores y cron semanal estadístico"
+              aria-label="6 noticias diarias de semiconductores y radar semanal estadístico"
             >
               <svg viewBox="0 0 126 126" aria-hidden>
                 <defs>

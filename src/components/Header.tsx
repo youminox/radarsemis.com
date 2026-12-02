@@ -67,7 +67,7 @@ export default function Header() {
               className="inline-flex items-center gap-1 hover:text-fxblue transition cursor-pointer py-2"
               aria-expanded={catsOpen}
             >
-              <span>12 Silos</span>
+              <span>Categorías</span>
               <span className="text-xs opacity-70" aria-hidden>
                 ▾
               </span>

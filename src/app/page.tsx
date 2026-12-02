@@ -88,15 +88,15 @@ const TICKER_TAPE_2 = [
 const HOME_FAQS = [
   {
     q: "¿Cada cuánto se publican las noticias de empresas de semiconductores en RadarSemis.com?",
-    a: "Nuestro sistema automatizado conectado a base de datos publica al menos 6 crónicas todos los días divididas en dos ediciones estratégicas para traders e inversores: 3 artículos temprano antes de la apertura de Wall Street y 3 artículos al cierre de la tarde.",
+    a: "Publicamos al menos 6 crónicas todos los días divididas en dos ediciones estratégicas para traders e inversores: 3 artículos temprano antes de la apertura de Wall Street y 3 artículos al cierre de la tarde.",
   },
   {
     q: "¿Cómo funciona el laboratorio estadístico semanal y mensual del Dow Jones, Nasdaq y SOX?",
     a: "Analizamos hasta cinco décadas de cierres históricos reales en Nasdaq Composite (IXIC), S&P 500 (SPX), Dow Jones (DJI) y el índice de semiconductores (SOX). Mostramos cuántas veces cada semana del mes o cada mes (por ejemplo, Noviembre frente a Diciembre) cerró en positivo o en negativo, junto con su retorno medio y eventos especiales como OpEx o el Rally de Santa Claus.",
   },
   {
-    q: "¿Qué empresas y ETFs cubre la biblioteca de 1,000 artículos de RadarSemis?",
-    a: "Cubrimos en profundidad toda la cadena de suministro sin solapamientos: diseñadores fabless (NVIDIA, AMD, Broadcom, Qualcomm, Marvell), fundiciones puras (TSMC, Intel Foundry, GlobalFoundries), equipos WFE y litografía (ASML, Applied Materials, Lam Research, KLA), memoria (Micron, SK Hynix, Samsung), software EDA/IP (Synopsys, Cadence, ARM) y ETFs sectoriales (SMH, SOXX, XSD y alternativas UCITS).",
+    q: "¿Qué empresas y ETFs cubre el catálogo de análisis de RadarSemis?",
+    a: "Cubrimos en profundidad toda la cadena de suministro del silicio: diseñadores fabless (NVIDIA, AMD, Broadcom, Qualcomm, Marvell), fundiciones puras (TSMC, Intel Foundry, GlobalFoundries), equipos WFE y litografía (ASML, Applied Materials, Lam Research, KLA), memoria (Micron, SK Hynix, Samsung), software EDA/IP (Synopsys, Cadence, ARM) y ETFs sectoriales (SMH, SOXX, XSD y alternativas UCITS).",
   },
   {
     q: "¿Por qué incluyen guías de monitores, GPUs RTX, Mini PCs y libros en Amazon?",
@@ -250,8 +250,8 @@ export default async function HomePage() {
     {
       v: 12,
       dec: 0,
-      u: "silos",
-      l: "Arquitectura temática",
+      u: "áreas",
+      l: "Cobertura sectorial",
       note: "Bolsa, fabricación, trading y hardware IA",
       pct: 95,
     },
@@ -259,8 +259,8 @@ export default async function HomePage() {
       v: 1000,
       dec: 0,
       u: "guías",
-      l: "Biblioteca evergreen",
-      note: "0% canibalización de intención en Google",
+      l: "Biblioteca especializada",
+      note: "Empresas, ETFs, ciclos y estaciones IA",
       pct: 100,
     },
   ];
@@ -399,10 +399,10 @@ export default async function HomePage() {
         <section className="py-20 bg-white">
           <div className="wrap">
             <div className="max-w-3xl">
-              <span className="eyebrow">Arquitectura de 1,000 Artículos Especializados</span>
+              <span className="eyebrow">Cobertura Integral del Sector</span>
               <SplitHeading
-                text="12 Ejes Temáticos"
-                accent={{ text: "sin canibalización", className: "text-fxblue" }}
+                text="12 Ejes de Análisis"
+                accent={{ text: "Bursátil y Hardware IA", className: "text-fxblue" }}
                 className="section-title mt-2.5 text-fxink"
               />
               <p className="mt-3 text-[var(--muted)]">
@@ -437,7 +437,7 @@ export default async function HomePage() {
                     </p>
                   </div>
                   <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-fxblue">
-                    <span>Explorar pilar</span>
+                    <span>Explorar categoría</span>
                     <span className="transition group-hover:translate-x-1">→</span>
                   </span>
                 </Link>

@@ -63,7 +63,7 @@ export default async function EstadisticasMercadoPage() {
 
         <section className="py-16 bg-white">
           <div className="wrap">
-            <span className="eyebrow">Archivo del Cron Semanal Dominical</span>
+            <span className="eyebrow">Archivo de Informes Semanales</span>
             <h2 className="section-title mt-2 text-fxink">
               Boletines estadísticos semanales publicados
             </h2>
