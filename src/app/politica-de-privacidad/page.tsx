@@ -77,7 +77,7 @@ export default function PoliticaPrivacidadPage() {
         estrictamente necesario para cumplir dichas finalidades.
       </p>
 
-      <h2>4. Destinatarios e infraestructura tecnológica</h2>
+      <h2>4. Destinatarios, publicidad (Google AdSense) e infraestructura tecnológica</h2>
       <p>
         No vendemos ni cedemos datos personales a terceros. Utilizamos
         proveedores de infraestructura en la nube de primer nivel (alojamiento
@@ -85,6 +85,23 @@ export default function PoliticaPrivacidadPage() {
         mediante API segura) sujetos a acuerdos de confidencialidad y seguridad.
         Al hacer clic en enlaces hacia Amazon.com o Amazon.es, pasarás a regirte
         por la política de privacidad de Amazon.
+      </p>
+      <p>
+        Asimismo, este sitio utiliza <strong>Google AdSense</strong> para
+        mostrar publicidad. Proveedores externos, incluido Google, emplean
+        cookies para publicar anuncios basados en las visitas anteriores del
+        usuario a RadarSemis.com o a otros sitios web. El uso de cookies de
+        publicidad permite a Google y a sus socios mostrar anuncios relevantes;
+        puedes inhabilitar la publicidad personalizada en cualquier momento
+        desde{" "}
+        <a
+          href="https://adssettings.google.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Configuración de anuncios de Google
+        </a>
+        .
       </p>
 
       <h2>5. Derechos del usuario</h2>

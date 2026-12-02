@@ -53,15 +53,35 @@ export default function PoliticaCookiesPage() {
         </li>
       </ul>
 
-      <h2>3. Cookies de terceros (Amazon)</h2>
+      <h2>3. Cookies de terceros (Google AdSense y Amazon)</h2>
       <p>
-        RadarSemis.com no instala cookies publicitarias invasivas al cargar sus
-        páginas. Únicamente si decides pulsar un enlace de afiliado hacia{" "}
-        <code>Amazon.com</code> o <code>Amazon.es</code>, Amazon establecerá en
-        su propio dominio las cookies necesarias para atribuir correctamente la
-        referencia comercial conforme a las condiciones de su programa de
-        afiliados.
+        Utilizamos servicios de terceros que pueden instalar cookies en tu
+        navegador para fines publicitarios o de atribución comercial:
       </p>
+      <ul>
+        <li>
+          <strong>Google AdSense:</strong> Google, como proveedor tercero,
+          utiliza cookies (como la cookie de publicidad de Google) para mostrar
+          anuncios en RadarSemis.com en función de tus visitas previas a este u
+          otros sitios web. Puedes gestionar o inhabilitar la publicidad
+          personalizada desde{" "}
+          <a
+            href="https://adssettings.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Configuración de anuncios de Google
+          </a>
+          .
+        </li>
+        <li>
+          <strong>Amazon Associates:</strong> al pulsar un enlace de afiliado
+          hacia <code>Amazon.com</code> o <code>Amazon.es</code>, Amazon
+          establece en su propio dominio las cookies necesarias para atribuir
+          correctamente la referencia comercial conforme a las condiciones de su
+          programa de afiliados.
+        </li>
+      </ul>
 
       <h2>4. Cómo gestionar o borrar cookies y almacenamiento local</h2>
       <p>
