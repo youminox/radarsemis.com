@@ -27,9 +27,6 @@ export default function Footer() {
             </p>
             <div className="mt-4 space-y-1 text-xs text-white/65">
               <p>
-                <strong className="text-white">Titular:</strong> {LEGAL_OWNER}
-              </p>
-              <p>
                 <strong className="text-white">Domicilio:</strong>{" "}
                 {LEGAL_LOCATION}
               </p>
@@ -172,12 +169,15 @@ export default function Footer() {
             </strong>{" "}
             Atención: {FINANCIAL_DISCLAIMER}.
           </p>
-          <p className="pt-2 text-white/45">
-            © {new Date().getFullYear()} RadarSemis.com · Titular:{" "}
-            {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
-            <a href={`mailto:${LEGAL_EMAIL}`} className="underline">
-              {LEGAL_EMAIL}
-            </a>
+          <p className="pt-2 text-white/70">
+            © {new Date().getFullYear()} RadarSemis.com · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-sky-300 underline underline-offset-4 hover:text-emerald-300 transition"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
         </div>
       </div>

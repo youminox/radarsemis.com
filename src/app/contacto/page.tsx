@@ -11,7 +11,7 @@ import {
 export const metadata: Metadata = {
   title: "Contacto Editorial · RadarSemis.com",
   description:
-    "Datos de contacto directo con CARLOS LINGAN BORJA (Lima, Perú · info@charlielingan.com) y asistencia en línea en RadarSemis.com.",
+    "Datos de contacto directo con CARLOS EDEN LINGAN BORJA (Lima, Perú · info@charlielingan.com) y asistencia en línea en RadarSemis.com.",
   alternates: { canonical: `${SITE_URL}/contacto/` },
 };
 

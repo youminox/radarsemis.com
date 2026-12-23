@@ -11,7 +11,7 @@ import { AMAZON_TAG_ES, AMAZON_TAG_US } from "@/lib/amazon";
 export const metadata: Metadata = {
   title: "Aviso Legal y Descargo de Responsabilidad Financiera",
   description:
-    "Información legal del titular CARLOS LINGAN BORJA (Lima, Perú), propiedad intelectual y descargo de responsabilidad financiera de RadarSemis.com.",
+    "Información legal del titular CARLOS EDEN LINGAN BORJA (Lima, Perú), propiedad intelectual y descargo de responsabilidad financiera de RadarSemis.com.",
   alternates: { canonical: `${SITE_URL}/aviso-legal/` },
 };
 

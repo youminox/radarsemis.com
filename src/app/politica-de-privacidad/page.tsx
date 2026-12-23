@@ -10,7 +10,7 @@ import {
 export const metadata: Metadata = {
   title: "Política de Privacidad y Protección de Datos",
   description:
-    "Política de privacidad de RadarSemis.com, responsable del tratamiento CARLOS LINGAN BORJA (Lima, Perú · info@charlielingan.com).",
+    "Política de privacidad de RadarSemis.com, responsable del tratamiento CARLOS EDEN LINGAN BORJA (Lima, Perú · info@charlielingan.com).",
   alternates: { canonical: `${SITE_URL}/politica-de-privacidad/` },
 };
 

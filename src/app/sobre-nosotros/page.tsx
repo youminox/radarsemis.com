@@ -8,9 +8,9 @@ import {
 } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Sobre RadarSemis.com y Carlos Lingan Borja",
+  title: "Sobre RadarSemis.com y Carlos Eden Lingan Borja",
   description:
-    "Conoce el propósito de RadarSemis.com, fundado por Carlos Lingan Borja en Lima, Perú, para unir análisis de semiconductores, estadística bursátil y hardware IA.",
+    "Conoce el propósito de RadarSemis.com, fundado por Carlos Eden Lingan Borja en Lima, Perú, para unir análisis de semiconductores, estadística bursátil y hardware IA.",
   alternates: { canonical: `${SITE_URL}/sobre-nosotros/` },
 };
 

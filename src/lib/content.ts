@@ -4,11 +4,11 @@ import categories from "@/data/categories.json";
 
 export const SITE_URL = "https://radarsemis.com";
 export const SITE_NAME = "RadarSemis.com";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Titular del sitio web: CARLOS LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
+  "Titular del sitio web: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
 
 export const FINANCIAL_DISCLAIMER =
   "la información publicada en RadarSemis.com tiene carácter exclusivamente periodístico, educativo y estadístico; no constituye asesoramiento financiero personalizado, recomendación de inversión ni oferta de compraventa de valores. Las marcas comerciales y tickers mencionados (NVIDIA, TSMC, ASML, AMD, Broadcom, Micron, Intel, Qualcomm, ARM, Amazon, entre otros) pertenecen a sus respectivos propietarios";
@@ -297,13 +297,14 @@ export const organizationLd = {
 export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
-  name: LEGAL_OWNER,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
-  jobTitle: "Fundador & Editor Jefe de RadarSemis.com",
+  jobTitle: "Fundador & Director Editorial de RadarSemis.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Lima",
     addressCountry: "PE",
   },
-  url: `${SITE_URL}/sobre-nosotros/`,
+  url: `${SITE_URL}/carlos-eden-lingan-borja/`,
 };
