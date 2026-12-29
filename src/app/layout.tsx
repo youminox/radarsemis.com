@@ -10,6 +10,7 @@ import {
   organizationLd,
   personLd,
 } from "@/lib/content";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = localFont({
   src: "../fonts/Outfit-Variable-latin.woff2",
@@ -95,6 +96,7 @@ export default function RootLayout({
         <SmoothScroll />
         {children}
         <RadarSemisChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
