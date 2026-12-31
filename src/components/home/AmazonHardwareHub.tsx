@@ -10,7 +10,18 @@ import {
   type AmazonProductRecommendation,
   type AmazonStoreRegion,
 } from "@/lib/amazon";
+import {
+  type AmazonBundleResponse,
+  type AmazonLiveItem,
+  ensureAmazonTag,
+  fetchAmazonBundleES,
+  formatAmazonUpdatedAt,
+  getLatestFetchedAt,
+  resolveLiveProductFromBundle,
+} from "@/lib/amazon-creators-client";
 import { trackClick } from "@/lib/client-constants";
+
+const REGION_SYNC_EVENT = "rs:amazon-region-change";
 
 const TABS: {
   id: string;
@@ -59,31 +70,111 @@ const TABS: {
   },
 ];
 
+function HubProductPhoto({
+  imageUrl,
+  alt,
+}: {
+  imageUrl?: string | null;
+  alt: string;
+}) {
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setFailed(false);
+  }, [imageUrl]);
+
+  if (!imageUrl || failed) return null;
+
+  return (
+    <div className="mt-3.5 flex h-44 w-full items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-3">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={imageUrl}
+        alt={alt}
+        loading="lazy"
+        onError={() => setFailed(true)}
+        className="max-h-full max-w-full object-contain"
+      />
+    </div>
+  );
+}
+
 export default function AmazonHardwareHub() {
   const [tab, setTab] = useState("setup");
   const [region, setRegion] = useState<AmazonStoreRegion>("US");
   const [screens, setScreens] = useState(3);
+  const [bundle, setBundle] = useState<AmazonBundleResponse | null>(null);
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
+    const onSync = (ev: Event) => {
+      const custom = ev as CustomEvent<AmazonStoreRegion>;
+      if (custom.detail === "US" || custom.detail === "ES") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_SYNC_EVENT, onSync);
+    return () => window.removeEventListener(REGION_SYNC_EVENT, onSync);
   }, []);
 
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
       window.localStorage.setItem("rs_amazon_region", next);
+      window.dispatchEvent(
+        new CustomEvent<AmazonStoreRegion>(REGION_SYNC_EVENT, { detail: next })
+      );
     } catch {
       // ignore
     }
   };
 
   const activeGroup = TABS.find((t) => t.id === tab) || TABS[0];
+
+  useEffect(() => {
+    if (region !== "ES") {
+      setBundle(null);
+      return;
+    }
+
+    let cancelled = false;
+    const asins: string[] = [];
+    const searchQueries: string[] = [];
+    for (const prod of activeGroup.products) {
+      if (prod.asinES) asins.push(prod.asinES);
+      else if (prod.queryES) searchQueries.push(prod.queryES);
+    }
+
+    fetchAmazonBundleES({
+      asins,
+      search_queries: searchQueries,
+      partner_tag: AMAZON_TAG_ES,
+    }).then((res) => {
+      if (!cancelled) setBundle(res);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [region, activeGroup]);
+
   const storeName =
     region === "US" ? "Amazon.com (EE. UU.)" : "Amazon.es (España)";
   const activeTag = region === "US" ? AMAZON_TAG_US : AMAZON_TAG_ES;
 
-  const recommendedPowerVa = screens <= 2 ? "1000VA – 1350VA" : "1500VA Sinewave";
+  const recommendedPowerVa =
+    screens <= 2 ? "1000VA – 1350VA" : "1500VA Sinewave";
   const recommendedRam = screens <= 2 ? "32 GB DDR5" : "64 GB DDR5 Dual-Channel";
+
+  const resolvedItems: Array<AmazonLiveItem | null> =
+    region === "ES" && bundle?.live
+      ? activeGroup.products.map(
+          (prod) => resolveLiveProductFromBundle(prod, bundle).item
+        )
+      : [];
+  const updatedAtLabel =
+    region === "ES" && bundle?.live
+      ? formatAmazonUpdatedAt(getLatestFetchedAt(resolvedItems))
+      : null;
 
   return (
     <div className="space-y-8">
@@ -136,7 +227,23 @@ export default function AmazonHardwareHub() {
 
       <div className="grid gap-6 md:grid-cols-2">
         {activeGroup.products.map((prod) => {
-          const url = buildAmazonUrl(prod, region);
+          const fallbackUrl = buildAmazonUrl(prod, region);
+          const { item: liveItem, alternatives } =
+            region === "ES" && bundle?.live
+              ? resolveLiveProductFromBundle(prod, bundle)
+              : { item: null, alternatives: [] };
+
+          const liveImg =
+            liveItem?.image_large_url || liveItem?.image_medium_url || null;
+          const url =
+            region === "ES" && liveItem?.detail_page_url
+              ? ensureAmazonTag(
+                  liveItem.detail_page_url,
+                  AMAZON_TAG_ES,
+                  fallbackUrl
+                )
+              : fallbackUrl;
+
           return (
             <div
               key={prod.id}
@@ -146,12 +253,87 @@ export default function AmazonHardwareHub() {
                 <span className="inline-block rounded-full bg-fxsky px-3 py-1 text-xs font-extrabold text-fxbluedeep">
                   {prod.badge}
                 </span>
+
+                <HubProductPhoto imageUrl={liveImg} alt={prod.title} />
+
                 <h3 className="mt-3 font-display text-xl font-extrabold text-fxink leading-snug">
                   {prod.title}
                 </h3>
                 <p className="mt-2 text-sm text-[var(--muted)] leading-relaxed">
                   {prod.subtitle}
                 </p>
+
+                {region === "ES" && bundle?.live && liveItem && (
+                  <div className="mt-3">
+                    {liveItem.is_out_of_stock ? (
+                      <div className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs text-amber-950">
+                        <p className="font-extrabold">
+                          ⚠️ Temporalmente sin stock en Amazon.es
+                        </p>
+                        {alternatives.length > 0 && (
+                          <div className="mt-2 space-y-1.5">
+                            {alternatives.slice(0, 2).map((alt) => {
+                              const altUrl = ensureAmazonTag(
+                                alt.detail_page_url,
+                                AMAZON_TAG_ES,
+                                `https://www.amazon.es/dp/${alt.asin}?tag=${AMAZON_TAG_ES}`
+                              );
+                              return (
+                                <a
+                                  key={alt.asin}
+                                  href={altUrl}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener noreferrer"
+                                  onClick={() =>
+                                    trackClick({
+                                      article_slug: `home-hub-alt-${alt.asin}`,
+                                      article_title: alt.title || alt.asin,
+                                      category: "amazon",
+                                      target_url: altUrl,
+                                    })
+                                  }
+                                  className="flex items-center justify-between gap-2 rounded-lg border border-amber-200 bg-white px-2.5 py-1.5 text-[11px] hover:border-amber-400"
+                                >
+                                  <span className="truncate font-bold text-slate-900">
+                                    {alt.title || alt.asin}
+                                  </span>
+                                  <span className="shrink-0 font-extrabold text-emerald-700">
+                                    {alt.price_display || "✓ En stock"}
+                                  </span>
+                                </a>
+                              );
+                            })}
+                          </div>
+                        )}
+                      </div>
+                    ) : liveItem.price_display ? (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-display text-2xl font-extrabold text-fxink">
+                          {liveItem.price_display}
+                        </span>
+                        {liveItem.list_price_display &&
+                          liveItem.list_price_display !==
+                            liveItem.price_display && (
+                            <span className="text-xs text-slate-400 line-through">
+                              {liveItem.list_price_display}
+                            </span>
+                          )}
+                        {liveItem.savings_percentage &&
+                          liveItem.savings_percentage > 0 && (
+                            <span className="rounded-full bg-emerald-500 px-2 py-0.5 text-[11px] font-extrabold text-white">
+                              -{liveItem.savings_percentage}%
+                            </span>
+                          )}
+                        {liveItem.in_stock && (
+                          <span className="rounded-full border border-emerald-200 bg-emerald-100 px-2 py-0.5 text-[11px] font-extrabold text-emerald-800">
+                            ✓ En stock
+                          </span>
+                        )}
+                      </div>
+                    ) : null}
+                  </div>
+                )}
+
                 {prod.specs && (
                   <div className="mt-4 grid grid-cols-2 gap-2 rounded-2xl bg-slate-50 p-3 text-xs border border-[var(--line)]">
                     <div>
@@ -208,6 +390,14 @@ export default function AmazonHardwareHub() {
           );
         })}
       </div>
+
+      {region === "ES" && updatedAtLabel && (
+        <p className="text-center text-xs text-[var(--muted)]">
+          Precios y disponibilidad de Amazon.es actualizados el {updatedAtLabel}.
+          Los precios y el stock pueden variar en el momento de la compra ·
+          Afiliado oficial Amazon ({AMAZON_TAG_ES}).
+        </p>
+      )}
 
       {/* Configurador interactivo rápido de Estación de Trading & IA */}
       <div className="rounded-3xl bg-gradient-to-br from-[#051326] via-[#09213c] to-[#052925] p-6 sm:p-8 text-white shadow-xl">

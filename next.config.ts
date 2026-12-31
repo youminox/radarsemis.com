@@ -13,6 +13,16 @@ const nextConfig: NextConfig = {
         hostname: "ehwjvuhbimqakvzqbvvg.supabase.co",
         pathname: "/storage/v1/object/public/**",
       },
+      {
+        protocol: "https",
+        hostname: "m.media-amazon.com",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "images-na.ssl-images-amazon.com",
+        pathname: "/**",
+      },
     ],
   },
   async headers() {

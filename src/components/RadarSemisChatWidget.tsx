@@ -21,6 +21,7 @@ import {
 const STORAGE_SESSION_KEY = "rs_chat_session";
 const STORAGE_MESSAGES_KEY = "rs_chat_messages";
 const STORAGE_TEASER_KEY = "rs_chat_teaser";
+const REGION_SYNC_EVENT = "rs:amazon-region-change";
 
 export interface ChatArticleCard {
   slug: string;
@@ -40,6 +41,15 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  ctaLabel?: string;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean | null;
+  isOutOfStock?: boolean | null;
+  live?: boolean;
+  fetchedAt?: string | null;
 }
 
 interface ChatMessage {
@@ -64,6 +74,109 @@ const INITIAL_QUICK_OPTIONS = [
 const DEFAULT_WELCOME =
   "¡Hola! 📊🔬 Soy el Analista IA de RadarSemis.com (modelo mini rápido predeterminado). Pregúntame sobre empresas de semiconductores (NVDA, TSMC, ASML, AMD, MU), estadísticas históricas del Dow Jones, Nasdaq y SOX, o búsquedas de hardware IA, monitores y libros en Amazon.";
 
+function ChatProductCard({
+  prod,
+  region,
+  storeName,
+  sessionId,
+}: {
+  prod: ChatAmazonProductCard;
+  region: AmazonStoreRegion;
+  storeName: string;
+  sessionId: string | null;
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+  const isEsLive = region === "ES" && prod.live !== false;
+  const showPrice = isEsLive && !prod.isOutOfStock && Boolean(prod.priceDisplay);
+
+  return (
+    <div className="rounded-2xl border border-amber-300/80 bg-gradient-to-br from-white to-amber-50/70 p-3 shadow-sm">
+      <div className="flex items-start gap-2.5">
+        {prod.image && !imgFailed && (
+          <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-200/80 bg-white p-1.5">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={prod.image}
+              alt={prod.title}
+              loading="lazy"
+              onError={() => setImgFailed(true)}
+              className="max-h-full max-w-full object-contain"
+            />
+          </div>
+        )}
+        <div className="min-w-0 flex-1">
+          <span className="inline-block rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
+            {prod.badge}
+          </span>
+          <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
+            {prod.title}
+          </p>
+          <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
+            {prod.subtitle}
+          </p>
+        </div>
+      </div>
+
+      {isEsLive && (showPrice || prod.inStock || prod.isOutOfStock) && (
+        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          {prod.isOutOfStock ? (
+            <span className="inline-flex items-center rounded-full border border-amber-300 bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-900">
+              ⚠️ Temporalmente sin stock
+            </span>
+          ) : (
+            <>
+              {showPrice && (
+                <span className="font-display text-sm font-extrabold text-slate-950">
+                  {prod.priceDisplay}
+                </span>
+              )}
+              {showPrice &&
+                prod.listPriceDisplay &&
+                prod.listPriceDisplay !== prod.priceDisplay && (
+                  <span className="text-[10px] text-slate-400 line-through">
+                    {prod.listPriceDisplay}
+                  </span>
+                )}
+              {showPrice &&
+                prod.savingsPercentage &&
+                prod.savingsPercentage > 0 && (
+                  <span className="rounded-full bg-emerald-500 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                    -{prod.savingsPercentage}%
+                  </span>
+                )}
+              {prod.inStock && (
+                <span className="rounded-full border border-emerald-200 bg-emerald-100 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                  ✓ En stock
+                </span>
+              )}
+            </>
+          )}
+        </div>
+      )}
+
+      <a
+        href={prodUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        onClick={() =>
+          trackClick({
+            session_id: sessionId,
+            article_slug: prod.id,
+            article_title: prod.title,
+            category: "amazon",
+            target_url: prodUrl,
+          })
+        }
+        className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-400 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-300 transition"
+      >
+        <span>{prod.ctaLabel || `Ver en ${storeName}`}</span>
+        <span aria-hidden>↗</span>
+      </a>
+    </div>
+  );
+}
+
 export default function RadarSemisChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [isEnabled, setIsEnabled] = useState(true);
@@ -78,8 +191,28 @@ export default function RadarSemisChatWidget() {
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
 
+  const changeRegion = (next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      window.localStorage.setItem("rs_amazon_region", next);
+      window.dispatchEvent(
+        new CustomEvent<AmazonStoreRegion>(REGION_SYNC_EVENT, { detail: next })
+      );
+    } catch {
+      // ignore
+    }
+  };
+
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
+    const onRegionSync = (ev: Event) => {
+      const custom = ev as CustomEvent<AmazonStoreRegion>;
+      if (custom.detail === "US" || custom.detail === "ES") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_SYNC_EVENT, onRegionSync);
+
     try {
       const savedSession = localStorage.getItem(STORAGE_SESSION_KEY);
       if (savedSession) setSessionId(savedSession);
@@ -122,6 +255,7 @@ export default function RadarSemisChatWidget() {
       .catch(() => {});
 
     return () => {
+      window.removeEventListener(REGION_SYNC_EVENT, onRegionSync);
       if (t1) clearTimeout(t1);
       if (t2) clearTimeout(t2);
     };
@@ -315,7 +449,9 @@ export default function RadarSemisChatWidget() {
                   onClick={() =>
                     trackClick({
                       session_id: sessionId,
-                      article_slug: isAmazon ? "chat-amazon-link" : "chat-guide-link",
+                      article_slug: isAmazon
+                        ? "chat-amazon-link"
+                        : "chat-guide-link",
                       article_title: label,
                       category: isAmazon ? "amazon" : "guide",
                       target_url: rawUrl,
@@ -387,10 +523,10 @@ export default function RadarSemisChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "US"
                       ? "bg-amber-400 text-slate-950"
@@ -401,7 +537,7 @@ export default function RadarSemisChatWidget() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "ES"
                       ? "bg-amber-400 text-slate-950"
@@ -481,44 +617,15 @@ export default function RadarSemisChatWidget() {
                       <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                         🛒 Productos recomendados en {storeName}:
                       </p>
-                      {m.recommendedProducts.map((prod) => {
-                        const prodUrl =
-                          region === "ES" ? prod.urlES : prod.urlUS;
-                        return (
-                          <div
-                            key={prod.id}
-                            className="rounded-2xl border border-amber-300/80 bg-gradient-to-br from-white to-amber-50/70 p-3 shadow-sm"
-                          >
-                            <span className="inline-block rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
-                              {prod.badge}
-                            </span>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
-                            <a
-                              href={prodUrl}
-                              target="_blank"
-                              rel="nofollow sponsored noopener noreferrer"
-                              onClick={() =>
-                                trackClick({
-                                  session_id: sessionId,
-                                  article_slug: prod.id,
-                                  article_title: prod.title,
-                                  category: "amazon",
-                                  target_url: prodUrl,
-                                })
-                              }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-400 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-300 transition"
-                            >
-                              <span>Ver en {storeName}</span>
-                              <span>↗</span>
-                            </a>
-                          </div>
-                        );
-                      })}
+                      {m.recommendedProducts.map((prod) => (
+                        <ChatProductCard
+                          key={prod.id}
+                          prod={prod}
+                          region={region}
+                          storeName={storeName}
+                          sessionId={sessionId}
+                        />
+                      ))}
                     </div>
                   )}
 
