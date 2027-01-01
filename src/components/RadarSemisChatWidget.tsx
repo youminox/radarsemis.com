@@ -186,7 +186,7 @@ export default function RadarSemisChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
@@ -194,7 +194,7 @@ export default function RadarSemisChatWidget() {
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      window.localStorage.setItem("rs_amazon_region", next);
+      window.localStorage.setItem("rs_amazon_region_v2", next);
       window.dispatchEvent(
         new CustomEvent<AmazonStoreRegion>(REGION_SYNC_EVENT, { detail: next })
       );

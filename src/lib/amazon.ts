@@ -50,31 +50,14 @@ export function buildAmazonUrl(
 }
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "US";
-  }
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("rs_amazon_region");
-    if (saved === "US" || saved === "ES") return saved;
+    const saved = window.localStorage.getItem("rs_amazon_region_v2");
+    if (saved === "ES" || saved === "US") return saved;
   } catch {
-    // ignore
+    // ignore storage errors
   }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "US";
-  }
+  return "ES";
 }
 
 export const CATALOG: Record<string, AmazonProductRecommendation> = {
